@@ -15,11 +15,11 @@ One of the most powerful and flexible features of Fahrenheit is that it allows h
 You must now decide how to proceed. Execution must return to the caller (whichever function invoked the function you replaced), _but_ you decide how to get there.
 
 You can:
-- Modify the parameters the function was called with or do some action _before_ passing execution to the game function you overrode.
+- Modify the parameters the function was called with or do some action _before_ passing execution to the overridden function.
   - This is commonly termed a _prefix hook_.
-- Pass execution to the game function you overrode, but intercept and/or modify its result or do some action _before_ returning execution to the game.
+- Pass execution to the overridden function, but intercept and/or modify its result or do some action _after_ it, before returning execution to the game.
   - This is commonly termed a _postfix hook_.
-- Entirely replace the game function you overrode, by performing whatever _you_ wish instead then returning execution to the game.
+- Entirely replace the overridden function, doing any action you wish instead, then returning execution to the game.
   - This is simply referred to as a hook, or a _replacement_.
 
 The important thing to note is that taking control of execution in this way implies _responsibility_ for what occurs next. If you cause an error or throw an exception without handling it, it will propagate and crash the game process. If you return a value the caller does not expect, that will also more likely than not crash the game. 
