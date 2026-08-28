@@ -1,4 +1,4 @@
-This page lists a number of commonly encountered issues when running Fahrenheit standalone, or in conjunction with other tools.
+This page lists a number of commonly encountered issues when running Fahrenheit standalone, or with other tools.
 
 - Do not run either the game or Fahrenheit as an administrator. This does not work and is strictly unsupported. 
 If you see a UAC icon (little shield) over your game executable, right click it, go to `Properties > Compatibility`, 
