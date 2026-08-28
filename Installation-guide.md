@@ -4,4 +4,4 @@ Fahrenheit has the following prerequisites:
 
 To install, create a folder called `fahrenheit` in your game directory, and extract the contents of a [release](https://github.com/fahrenheit-crew/fahrenheit/releases) into it.
 
-**Read the [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Compatibility-notes) before running.**
+**Read the [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Compatibility-guide) before running.**
