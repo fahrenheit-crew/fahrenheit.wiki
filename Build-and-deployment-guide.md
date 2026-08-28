@@ -24,7 +24,7 @@ Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 
 The native components require Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
 - C++ desktop development
-- .NET desktop development (if building everything on Windows)
+- .NET desktop development (if performing a full build)
 
 Once you have installed Visual Studio, enable the `vcpkg` package manager
 by issuing `vcpkg integrate install` at a Developer PowerShell prompt.
@@ -37,6 +37,7 @@ msbuild .\Fahrenheit.slnx /t:Restore /p:Configuration=Release
 msbuild .\Fahrenheit.slnx /p:Configuration=Release
 ```
 Alternatively, `Build Solution` in the IDE performs everything for you.
+
 For a Debug build, change the `Configuration` parameter to `Debug`.
 
 ## Deploying/installing and debugging a local build
