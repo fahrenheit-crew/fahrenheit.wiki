@@ -17,7 +17,7 @@ ffgriever's [External File Loader for FFX/FFX-2](https://gitlab.com/ffgriever/ff
   - EFL mods are trivially convertible to Fahrenheit format. We recommend that you do so to benefit from load order controls.
 
 [Untitled Project X](https://github.com/Kaldaien/UnX):
-- You **must** patch the game executable to be large-address-aware (apply the "4GB patch"), or you will run out of memory on boot.
+- You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
 
 [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/):
 - You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Compatibility properties`.
