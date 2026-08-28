@@ -1,7 +1,20 @@
 > [!WARNING]
 > Ensure the folder you cloned to does not contain special characters. This can cause build errors.
 
-Building **requires** Visual Studio 2026 (full IDE or Build Tools only) with the following workloads:
+Fahrenheit is generally subdivided into two parts:
+- The native (C++) components. These are the Stage 0 (`src/stage0`) and 1 (`src/stage1`) loaders.
+- The managed (.NET) components. These are the core library, SDK, runtime and tools, and any mods.
+
+## Managed component build
+
+The managed components can be built on any system that can run the [.NET SDK](https://dotnet.microsoft.com/en-us/download),
+or a .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
+
+To build them all, merely run `dotnet build -c {Debug|Release} .\Fahrenheit.slnx` in the folder you cloned Fahrenheit to.
+
+## Native component build
+
+The native components require the use of Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
 - .NET desktop development (latest version)
 - C++ desktop development (latest version)
 
@@ -16,6 +29,8 @@ msbuild .\Fahrenheit.slnx /p:Configuration=Release
 ```
 If using Visual Studio, `Build Solution` performs everything for you.
 For a Debug build, change the `Configuration` parameter to `Debug`.
+
+## Deploying/installing and debugging a local build
 
 To install/test your development build:
 - Create a subfolder in your game directory (where ``FFX.exe`` is) named ``fahrenheit``.
