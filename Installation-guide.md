@@ -19,4 +19,5 @@ To install, create a folder called `fahrenheit` in your game directory, and extr
 
 **Read the [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Compatibility-guide) before running.**
 
-Start a terminal in `fahrenheit/bin`, and execute `.\fhstage0.exe {PATH_TO_GAME_EXECUTABLE}`. On Linux, use Proton to do the same.
+Start a terminal in `fahrenheit/bin`, and execute `.\fhstage0.exe {PATH_TO_GAME_EXECUTABLE}`. 
+- On Linux, use Proton to do the same.
