@@ -5,6 +5,8 @@ Fahrenheit is generally subdivided into two parts:
 - The native (C++) components. These are the Stage 0 (`src/stage0`) and Stage 1 (`src/stage1`) loaders.
 - The managed (.NET) components. These are the core library, SDK, runtime and tools, and any mods.
 
+Non-Windows systems can build the managed components. Windows systems can perform full builds.
+
 ## Managed component build
 
 The managed components can be built on any system with a:
@@ -22,7 +24,7 @@ Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 
 ## Native component or full build
 
-The native components require Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
+Requires Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
 - C++ desktop development
 - .NET desktop development (if performing a full build)
 
