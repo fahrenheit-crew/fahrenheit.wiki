@@ -7,10 +7,11 @@ Fahrenheit is generally subdivided into two parts:
 
 ## Managed component build
 
-The managed components can be built on any system that can run the [.NET SDK](https://dotnet.microsoft.com/en-us/download),
-or a .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
+The managed components can be built on any system with a:
+- .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/)
+- or simply the CLI [.NET SDK](https://dotnet.microsoft.com/en-us/download).
 
-To build them all, merely run `dotnet build -c {Debug|Release} .\Fahrenheit.slnx` in the folder you cloned Fahrenheit to.
+To build them all, use your IDE or merely run `dotnet build -c {Debug|Release} .\Fahrenheit.slnx` in the folder you cloned Fahrenheit to.
 
 ## Native component build
 
