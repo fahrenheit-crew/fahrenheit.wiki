@@ -14,7 +14,7 @@ and ensure `Run this program as an administrator` is **not checked**.
 
 ffgriever's [External File Loader for FFX/FFX-2](https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader):
 - You may encounter undefined behavior because Fahrenheit has an integrated external file loader.
-  - EFL mods are trivially convertible to Fahrenheit format. We recommend that you do so to benefit from load order controls.
+  - EFL mods are trivially convertible to Fahrenheit format. We recommend that you do so and use the integrated EFL.
 
 [Untitled Project X](https://github.com/Kaldaien/UnX):
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
