@@ -1,6 +1,6 @@
 Fahrenheit is known to run at least on Windows and Linux systems.
 
-### Prerequisites
+## Prerequisites
 
 On Windows systems, you require:
 - The [.NET 10 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), in both x86 and x64 versions.
@@ -11,11 +11,11 @@ On Linux systems, you require:
 - Proton and Protontricks.
     - Use Protontricks to install the prerequisites for Windows systems into the game's Proton prefix.
 
-### Installing
+## Installing
 
 To install, create a folder called `fahrenheit` in your game directory, and extract the contents of a [release](https://github.com/fahrenheit-crew/fahrenheit/releases) into it.
 
-### Running
+## Running
 
 **Read the [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Compatibility-guide) before running.**
 
