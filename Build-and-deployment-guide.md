@@ -20,11 +20,11 @@ Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 > [!NOTE]
 > You can use a copy of the Stage 0 and Stage 1 loaders from the latest [release](https://github.com/fahrenheit-crew/fahrenheit/releases) on systems that cannot build them to compose a complete build.
 
-## Native component build
+## Native component or full build
 
-The native components require the use of Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
-- .NET desktop development (latest version)
-- C++ desktop development (latest version)
+The native components require Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
+- C++ desktop development
+- .NET desktop development (if building everything on Windows)
 
 Once you have installed Visual Studio, enable the `vcpkg` package manager
 by issuing `vcpkg integrate install` at a Developer PowerShell prompt.
