@@ -5,13 +5,13 @@ Fahrenheit is generally subdivided into two parts:
 - The native (C++) components. These are the Stage 0 (`src/stage0`) and Stage 1 (`src/stage1`) loaders.
 - The managed (.NET) components. These are the core library, SDK, runtime and tools, and any mods.
 
-Non-Windows systems can build the managed components. Windows systems can perform full builds.
+All systems can build the managed components. Windows systems can perform full builds.
 
 ## Managed component build
 
-The managed components can be built on any system with a:
-- .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
-- or simply the CLI [.NET SDK](https://dotnet.microsoft.com/en-us/download).
+One of the following is required:
+- A .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
+- The CLI [.NET SDK](https://dotnet.microsoft.com/en-us/download).
 
 To build them all:
 - With a .NET IDE, build the solution.
