@@ -2,16 +2,23 @@
 > Ensure the folder you cloned to does not contain special characters. This can cause build errors.
 
 Fahrenheit is generally subdivided into two parts:
-- The native (C++) components. These are the Stage 0 (`src/stage0`) and 1 (`src/stage1`) loaders.
+- The native (C++) components. These are the Stage 0 (`src/stage0`) and Stage 1 (`src/stage1`) loaders.
 - The managed (.NET) components. These are the core library, SDK, runtime and tools, and any mods.
 
 ## Managed component build
 
 The managed components can be built on any system with a:
-- .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/)
+- .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
 - or simply the CLI [.NET SDK](https://dotnet.microsoft.com/en-us/download).
 
-To build them all, use your IDE or merely run `dotnet build -c {Debug|Release} .\Fahrenheit.slnx` in the folder you cloned Fahrenheit to.
+To build them all:
+- With a .NET IDE, build the solution.
+- With the .NET SDK, run `dotnet build -c {Debug|Release} .\Fahrenheit.slnx` in the folder you cloned Fahrenheit to.
+
+Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
+
+> [!NOTE]
+> You can use a copy of the Stage 0 and Stage 1 loaders from the latest [release](https://github.com/fahrenheit-crew/fahrenheit/releases) on systems that cannot build them to compose a complete build.
 
 ## Native component build
 
@@ -21,6 +28,7 @@ The native components require the use of Visual Studio 2026 on Windows (IDE or B
 
 Once you have installed Visual Studio, enable the `vcpkg` package manager
 by issuing `vcpkg integrate install` at a Developer PowerShell prompt.
+
 Restart Visual Studio if it was open during this process.
 
 To build at a Developer PowerShell:
@@ -28,7 +36,7 @@ To build at a Developer PowerShell:
 msbuild .\Fahrenheit.slnx /t:Restore /p:Configuration=Release
 msbuild .\Fahrenheit.slnx /p:Configuration=Release
 ```
-If using Visual Studio, `Build Solution` performs everything for you.
+Alternatively, `Build Solution` in the IDE performs everything for you.
 For a Debug build, change the `Configuration` parameter to `Debug`.
 
 ## Deploying/installing and debugging a local build
