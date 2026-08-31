@@ -8,6 +8,7 @@ On Windows systems, you require:
 
 On Linux systems, you require:
 - To run the tools, the [.NET 10 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), x64 version.
+    - `dotnet {TOOL_NAME}.dll` will start a Linux-native version of the tool.
 - Proton and Protontricks.
     - Use Protontricks to install the prerequisites for Windows systems into the game's Proton prefix.
 
