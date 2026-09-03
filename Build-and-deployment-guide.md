@@ -47,7 +47,8 @@ For a Debug build, change the `Configuration` parameter to `Debug`.
 To install/test your development build, in the folder in which you cloned Fahrenheit:
 - Navigate to ``artifacts\deploy``, then ``dbg`` or ``rel`` depending on build type (Debug or Release).
 - Create a ``mods`` directory if it does not exist.
-- Create an empty, extensionless file called `loadorder` in the `mods` directory. Add the mod IDs of mods you wish to load, each on their own line.
+- Create an empty, extensionless file called `loadorder` in the `mods` directory.
+- In that file, add the mod IDs of mods you wish to load, each on their own line.
 - Open a terminal in ``bin``, then issue ``.\fhstage0.exe {ABSOLUTE_PATH_TO_GAME_BINARY}``.
 - Debugging can be performed from Visual Studio. Pass ``--debug`` to Stage 0, attach to either ``fhstage0.exe`` or ``FFX.exe``,
 and make sure to enable [mixed-mode debugging](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-debug-managed-and-native-code?view=vs-2022).
