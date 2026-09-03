@@ -30,3 +30,6 @@ Start a terminal in `bin`, and execute `.\fhstage0.exe {PATH_TO_GAME_EXECUTABLE}
 ## Uninstalling
 
 Just delete the folder you extracted the release to.
+
+> [!NOTE]
+> Remember that your save games and mod state are saved under that folder. Make a backup before deleting if you want to reinstall.
