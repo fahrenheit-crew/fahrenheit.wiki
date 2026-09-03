@@ -16,6 +16,9 @@ On Linux systems, you require:
 
 Extract the contents of a [release](https://github.com/fahrenheit-crew/fahrenheit/releases) into a new folder somewhere on your disk.
 
+> [!WARNING]
+> Don't extract a new release over an old one. For clean results, delete `bin` from your current installation first.
+
 ## Running
 
 **Read the [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Compatibility-guide) before running.**
@@ -31,7 +34,7 @@ Start a terminal in `bin`, and execute `.\fhstage0.exe {PATH_TO_GAME_EXECUTABLE}
 
 Just delete the folder you extracted the release to.
 
-> [!NOTE]
+> [!WARNING]
 > Remember that your configuration, save games and mod state are saved under that folder!
 >
 > Make a backup of `config`, `saves` and `state` before deleting if you want to reinstall.
