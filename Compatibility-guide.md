@@ -1,5 +1,16 @@
 This page lists a number of commonly encountered issues when running Fahrenheit standalone, or with other tools.
 
+## General notes
+
+Fahrenheit only works with **genuine, original Steam copies** of the [Final Fantasy X/X-2 HD Remaster](https://store.steampowered.com/app/359870/).
+
+We offer **no support**, and provide **no guarantee of functionality** for any other variants of this game.
+
+> [!NOTE]
+> Fahrenheit does not check the game's version in any way. Its extensive features, however, demand an _exact_ reliance on the game binary's layout. 
+>
+> Thus, any modified binaries will naturally cause errors that we cannot and will not fix.
+
 ## Windows systems
 
 Do not run either the game or Fahrenheit as an administrator. This does not work and is **strictly unsupported**.
