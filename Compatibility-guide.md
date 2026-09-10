@@ -7,7 +7,7 @@ Fahrenheit only works with **genuine, original Steam copies** of the [Final Fant
 We offer **no support**, and provide **no guarantee of functionality** for any other variants of this game.
 
 > [!NOTE]
-> Fahrenheit does not check the game's version in any way. Its extensive features, however, demand an _exact_ reliance on the game binary's layout. 
+> Fahrenheit does not check the game's version in any way. Its extensive features, however, rely on the game binary's _exact_ layout. 
 >
 > Thus, any modified binaries will naturally cause errors that we cannot and will not fix.
 
