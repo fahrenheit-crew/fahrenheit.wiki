@@ -16,8 +16,9 @@ On Linux systems, you require:
 
 Extract the contents of a [release](https://github.com/fahrenheit-crew/fahrenheit/releases) into a new folder somewhere on your disk.
 
-> [!WARNING]
-> When updating, you must delete `bin` from your installation before extracting the newer release into it.
+## Updating
+
+Delete the `bin` folder from your current installation, then extract the contents of a release into it.
 
 ## Running
 
