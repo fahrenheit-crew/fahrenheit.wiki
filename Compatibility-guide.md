@@ -31,14 +31,15 @@ ffgriever's [External File Loader for FFX/FFX-2](https://gitlab.com/ffgriever/ff
 
 [Untitled Project X](https://github.com/Kaldaien/UnX):
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
-  - If you do not, the game will run out of memory and crash on boot.
+- If you do not, the game will run out of memory and crash on boot.
+- We strongly recommend that you use mainline [Special K](https://github.com/SpecialKO/SpecialK) instead. UnX has no functionality that cannot be replicated with a Fahrenheit mod.
 
 [Special K](https://github.com/SpecialKO/SpecialK):
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
-  - If you do not, the game will run out of memory and crash on boot.
+- If you do not, the game will run out of memory and crash on boot.
 - `v1.0.0-alpha12` and later: You **must** pass `--external-debugger` in the SK(IF) launch options when launching Fahrenheit.
-  - If you do not, the game will deadlock on boot because both SK and Fahrenheit attempt to act as symbol and crash handlers.
+- If you do not, the game will deadlock on boot because both SK and Fahrenheit attempt to act as symbol and crash handlers.
 
 [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/):
 - You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Compatibility properties`.
-  - If you do not, Fahrenheit's user interface will not display, making you unable to save/load and interact with mods.
+- If you do not, Fahrenheit's user interface will not display, making you unable to save/load and interact with mods.
