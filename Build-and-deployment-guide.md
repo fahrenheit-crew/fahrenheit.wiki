@@ -50,7 +50,7 @@ To install/test your development build, in the folder in which you cloned Fahren
 - Create an empty, extensionless file called `loadorder` in the `mods` directory.
 - In that file, add the mod IDs of mods you wish to load, each on their own line.
 - Open a terminal in ``bin``, then issue ``.\fhstage0.exe {ABSOLUTE_PATH_TO_GAME_BINARY}``.
-- Debugging can be performed from Visual Studio. Pass ``--extdbg`` to Stage 0, attach to either ``fhstage0.exe`` or ``FFX.exe``,
+- Debugging can be performed from Visual Studio. Pass ``--extdbg`` and/or ``--wait`` to Stage 0, attach to either ``fhstage0.exe`` or ``FFX.exe``,
 and make sure to enable [mixed-mode debugging](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-debug-managed-and-native-code?view=vs-2022).
 
 > [!NOTE]
