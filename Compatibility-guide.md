@@ -34,7 +34,8 @@ EFL mods are trivially convertible to Fahrenheit format. We strongly recommend t
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
 
 If you do not, the game will run out of memory and crash on boot.
-- We strongly recommend that you use mainline [Special K](https://github.com/SpecialKO/SpecialK) instead. UnX has no functionality that cannot be replicated with a Fahrenheit mod.
+- We strongly recommend that you use mainline [Special K](https://github.com/SpecialKO/SpecialK) instead. 
+- UnX has no functionality that cannot be replicated with a Fahrenheit mod.
 
 [Special K](https://github.com/SpecialKO/SpecialK):
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
