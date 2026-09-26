@@ -41,7 +41,7 @@ If you do not, the game will run out of memory and crash on boot.
 - You **must** patch the game executable to be large-address-aware (apply the "4GB patch").
 
 If you do not, the game will run out of memory and crash on boot.
-- `v1.0.0-alpha12` and later: You **must** pass `--external-debugger` in the SK(IF) launch options when launching Fahrenheit.
+- `v1.0.0-alpha12` and later: You **must** pass `--extdbg` in the SK(IF) launch options when launching Fahrenheit.
 
 If you do not, the game will deadlock on boot because both SK and Fahrenheit attempt to act as symbol and crash handlers.
 
