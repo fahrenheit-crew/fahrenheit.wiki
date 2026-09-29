@@ -27,6 +27,7 @@ Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 Requires Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
 - C++ desktop development
 - .NET desktop development (if performing a full build)
+- Debugging Tools for Windows from the [Windows SDK](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads) corresponding to the one you installed through Visual Studio.
 
 Once you have installed Visual Studio, enable the `vcpkg` package manager
 by issuing `vcpkg integrate install` at a Developer PowerShell prompt.
