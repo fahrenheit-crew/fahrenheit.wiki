@@ -36,9 +36,10 @@ First, your Windows SDK must possess the Debugging Tools for Windows. To do so:
 - Select `Modify > Change`
 - Ensure `Debugging Tools for Windows` is checked - **do not** change any other tick
 - Click `Change`
-- Wait for the process to complete, then restart Visual Studio
 
 Second, enable the `vcpkg` package manager by issuing `vcpkg integrate install` at a Developer PowerShell.
+
+You may then restart Visual Studio and begin working with Fahrenheit.
 
 ### Building
 To build at a Developer PowerShell:
