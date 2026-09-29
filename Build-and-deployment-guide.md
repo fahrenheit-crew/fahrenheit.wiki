@@ -38,7 +38,7 @@ First, your Windows SDK must possess the Debugging Tools for Windows. To do so:
 - Click `Change`
 - Wait for the process to complete, then restart Visual Studio
 
-Second, enable the `vcpkg` package manager by issuing `vcpkg integrate install` at a Developer PowerShell prompt.
+Second, enable the `vcpkg` package manager by issuing `vcpkg integrate install` at a Developer PowerShell.
 
 ### Building
 To build at a Developer PowerShell:
