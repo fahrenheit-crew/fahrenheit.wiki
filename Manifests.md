@@ -1,10 +1,5 @@
 A manifest describes a mod and any specific behaviors it demands from the framework.
 
-> [!IMPORTANT]
-> Every Fahrenheit mod **must** have a manifest. The game will not launch otherwise.
->
-> A mod's manifest **must** be stored directly under its folder, with the exact name `{mod_id}.manifest.json`.
-
 The manifest is a [JSON file](https://www.json.org/json-en.html) containing one instance of [`FhManifest`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
 
 An example is given here:
@@ -21,6 +16,12 @@ An example is given here:
     "Flags":"NONE"
 }
 ```
+> [!IMPORTANT]
+> Every Fahrenheit mod **must** have a manifest. The game will not launch otherwise.
+>
+> A mod's manifest **must** be stored directly under its folder, with the exact name `{mod_id}.manifest.json`.
+>
+> The manifest's `Id` value **must** be equal to the mod's ID.
 
 ## Manifests for code mods
 
