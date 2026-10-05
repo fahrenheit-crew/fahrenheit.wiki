@@ -4,7 +4,9 @@ Fahrenheit is a fully self-contained modding system. That is to say:
 
 It is therefore useful to understand how this directory is laid out.
 
+## Installation directory layout
 The installation directory contains the following subdirectories:
+
 ### `bin`
 - Keeps the Fahrenheit libraries and binaries, and its dependencies.
 - **Do not** modify any part of this folder. This is strictly unsupported and will cause errors.
