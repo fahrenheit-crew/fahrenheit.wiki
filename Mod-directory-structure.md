@@ -10,16 +10,16 @@ The most basic property of any Fahrenheit mod is its ID. A mod's ID:
 - **Must not** contain characters that would be invalid in a Windows path string.
 
 > [!IMPORTANT]
+> Where-ever the documentation refers to `{mod_id}`, this is what is called for.
+> 
 > The name of a mod's folder, and of several files within, **must** be exactly equal to its mod ID.
->
-> Where-ever the documentation refers to {mod_id}, this is what is called for.
+
+## Mod files
 
 > [!WARNING]
 > **Do not** modify or delete any mod files or subfolders unless explicitly instructed to by the mod's developer.
 >
 > **Modifying mod files is strictly unsupported**. Each is necessary for a mod to properly load and function.
-
-## Mod files
 
 ### `{mod_id}.manifest.json`
 - Describes the mod to Fahrenheit, allowing it to be loaded.
