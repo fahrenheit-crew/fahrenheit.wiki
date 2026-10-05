@@ -45,7 +45,6 @@ These do not belong to Fahrenheit, but are still required.
 - It contains **one folder per module**, named after its full type name. Each contains one or more localization data files.
 - A localization data file must be named exactly `{LANG_ID}.json`, where `{LANG_ID}` is a ISO 639 language ID. 
 - For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).
-- {LINK LOCALIZATION FILE FORMAT TBD}
 
 ### `resources`
 - This folder is provided for the mod to use as it deems fit. Its contents are not prescribed in any way or form.
