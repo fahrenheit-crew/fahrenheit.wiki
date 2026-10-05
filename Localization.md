@@ -20,6 +20,7 @@ public class TemplateModule : FhModule {
     }
 }
 ```
+For this to work, you must provide the necessary localization data. See below.
 
 ## Localization folder
 
