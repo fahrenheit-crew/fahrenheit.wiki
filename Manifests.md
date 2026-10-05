@@ -1,8 +1,11 @@
-Every Fahrenheit mod **must** have a manifest. It describes the mod and any specific behaviors it demands from the framework.
+A manifest describes a mod and any specific behaviors it demands from the framework.
 
-It is a [JSON file](https://www.json.org/json-en.html) stored under the [mod's folder](Mod-directory-structure) as `{mod_id}.manifest.json`. 
+> [!IMPORTANT]
+> Every Fahrenheit mod **must** have a manifest. The game will not launch otherwise.
+>
+> A mod's manifest **must** be stored directly under its folder, with the exact name `{mod_id}.manifest.json`.
 
-Its structure can be found in `FhManifest` in [`src/core/module.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
+The manifest is a [JSON file](https://www.json.org/json-en.html) stored under the [mod's folder](Mod-directory-structure). Its structure can be found in `FhManifest` in [`src/core/module.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
 
 An example is given here:
 ```json
