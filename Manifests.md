@@ -58,4 +58,4 @@ For example, the manifest above was generated from the following project file:
 
 ## Manifests for file-based mods
 
-For file-based or existing mods, manifests can be created by hand.
+For file-based or existing mods, manifests **must** be created by hand.
