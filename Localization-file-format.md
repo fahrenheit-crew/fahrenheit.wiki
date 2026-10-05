@@ -1,3 +1,7 @@
+## Localization API
+
+## Localization file format
+
 A Fahrenheit localization file is a [JSON file](https://www.json.org/json-en.html) containing a single dictionary with string keys and values.
 
 An example is given here:
