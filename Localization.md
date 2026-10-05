@@ -8,15 +8,15 @@ public class TemplateModule : FhModule {
         string loc = FhApi.Localization.localize("backup_message.doom", this);
 
         // To get another module's string with a given ID for the current game language
-        string loc = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b");
+        string loc = FhApi.Localization.localize("Fahrenheit.TemplateModule.string_b");
 
         // To get your module's string with a given ID for a specific language
         string loc = FhApi.Localization.localize("backup_message.doom", this, "de-DE");
 
         // To get another module's string with a given ID for a specific language
-        string loc = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b", null, "de-DE");
+        string loc = FhApi.Localization.localize("Fahrenheit.TemplateModule.string_b", null, "de-DE");
         // or...
-        string loc = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b", lang_id: "de-DE");
+        string loc = FhApi.Localization.localize("Fahrenheit.TemplateModule.string_b", lang_id: "de-DE");
     }
 }
 ```
