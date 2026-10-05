@@ -30,7 +30,7 @@ The following manifest properties map to the following project file properties:
 - `Name` -> `AssemblyTitle`
 - `Desc` -> `Description`
 - `Authors` -> `Authors`
-- `Version` -> `InformationalVersion` if specified, otherwise `Version`
+- `Version` -> `Version`
 - `Link` -> `FhManifestHomePage` if specified, otherwise `RepositoryUrl`
 - `Flags` -> `FhManifestFlags`
 
