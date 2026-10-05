@@ -29,7 +29,7 @@ A few examples of valid IDs:
 ### `{mod_id}.manifest.json`
 - Describes the mod to Fahrenheit, allowing it to be loaded.
 - Each mod, whether purely file-based or not, **must** contain a manifest.
-- For mods created using the Fahrenheit SDK, the manifest is automatically generated on build.
+- See [Manifests](Manifests) for more information.
 
 ### `{mod_id}.dll`
 - Contains the mod's executable code. If the mod changes game logic in any way, this is where it is done.
