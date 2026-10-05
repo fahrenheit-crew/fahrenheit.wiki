@@ -29,7 +29,7 @@ Keeps mod(ule) configuration files; both user-visible and private mod settings.
 ### `crash`
 Keeps crash dumps, which contain essential debugging information about game crashes.
 - Contains **one core dump per crash** named after the time the crash occurred. 
-- When reporting an error, you **must** submit the relevant core dump.
+- When reporting an error, you will likely be expected to submit the relevant core dump.
 
 ### `logs`
 Keeps module logging output.
@@ -52,7 +52,7 @@ Keeps your save sets, which keep your save games.
 
 ### `state`
 Keeps your global and local state, which is per-module supplementary information. 
-- Global state applies to all save games, while local state is tied to each save game.
+- Global state applies at all times, while local state is tied to individual saves.
 - Contains **a global state folder** and **one folder for each unique save set hash**, each containing **one folder per save set**.
 
 > [!IMPORTANT]
