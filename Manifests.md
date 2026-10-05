@@ -37,7 +37,7 @@ The following project file properties map to the following manifest properties:
 > [!IMPORTANT]
 > It is advisable that you provide all attributes, but the only mandatory ones are `AssemblyName` and `FhManifestFlags`.
 >
-> The `AssemblyName` **must** be exactly equal to the mod's ID.
+> The `AssemblyName` **must** be equal to the mod's ID.
 
 For example, the manifest above was generated from the following project file:
 ```xml
