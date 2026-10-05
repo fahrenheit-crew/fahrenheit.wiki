@@ -35,7 +35,7 @@ The following project file properties map to the following manifest properties:
 - `Link` -> `FhManifestHomePage` if specified, otherwise `RepositoryUrl`
 - `Flags` -> `FhManifestFlags`
 
-For example, the manifest example above was generated from the following project file:
+For example, the manifest above was generated from the following project file:
 ```xml
 <Project Sdk="Fahrenheit.Sdk/1.0.0-alpha12">
     <PropertyGroup>
