@@ -1,5 +1,21 @@
 ## Localization API
 
+## Localization folder
+
+The designated location for localization file storage is your mod's [`lang`](Mod-directory-structure#lang) folder.
+
+In that folder:
+- Create **one folder per module**, named after the module's full type name. 
+- Place localization data files within, one for each supported locale.
+
+For example: 
+- `lang/Fahrenheit.Mods.Template.TemplateModule/en_US.json`
+- `lang/Fahrenheit.Mods.Template.TemplateModule/zh_Hant.json`
+- `lang/Fahrenheit.Mods.Template.OtherModule/en_US.json`
+
+> [!TIP]
+> By creating a folder for another mod's module, you can modify or even _add_ localization to other mods, as long as you follow them in the load order.
+
 ## Localization file format
 
 A Fahrenheit localization file is a [JSON file](https://www.json.org/json-en.html) containing a single dictionary with string keys and values.
@@ -18,6 +34,10 @@ An example is given here:
 > [!IMPORTANT]
 > A localization data file must be named exactly `{LANG_ID}.json`, where `{LANG_ID}` is a ISO 639 language ID. 
 >
-> For example: `en_US.json`, `zh_Hant.json`, `ko_KR.json`, `de_DE.json`. 
+> For example: 
+> - `en_US.json`
+> - `zh_Hant.json`
+> - `ko_KR.json`
+> - `de_DE.json` 
 >
 > For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).
