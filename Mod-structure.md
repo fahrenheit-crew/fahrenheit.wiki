@@ -27,21 +27,21 @@ A few examples of valid IDs:
 > **Modifying mod files is strictly unsupported**. Each is necessary for a mod to properly load and function.
 
 ### `{mod_id}.manifest.json`
-- Describes the mod to Fahrenheit, allowing it to be loaded.
+Describes the mod to Fahrenheit, allowing it to be loaded.
 - Each mod, whether purely file-based or not, **must** contain a manifest.
 - See [Manifests](Manifests) for more information.
 
 ### `{mod_id}.dll`
-- Contains the mod's executable code. If the mod changes game logic in any way, this is where it is done.
+Contains the mod's executable code. If the mod changes game logic in any way, this is where it is done.
 
 ### `{mod_id}.deps.json`
-- This file is a build artifact that encodes information about the mod DLL's dependencies.
+This file is a build artifact that encodes information about the mod DLL's dependencies.
 
 ### `{mod_id}.runtimeconfig.json`
-- This file is a build artifact that encodes information required to load the mod's DLL.
+This file is a build artifact that encodes information required to load the mod's DLL.
 
 ### `{mod_id}.pdb`
-- Contains debugging information for the mod's DLL. This is required to properly analyze crashes.
+Contains debugging information for the mod's DLL. This is required to properly analyze crashes.
 
 There may be supplementary files and folders beyond this, such as the mod's dependencies. 
 
@@ -50,7 +50,7 @@ These do not belong to Fahrenheit, but are still required.
 ## Mod subfolders
 
 ### `efl`
-- Keeps data files which will override the base game. Fahrenheit will load them with its built-in external file loader.
+Keeps data files which will override the base game. Fahrenheit will load them with its built-in external file loader.
 - It can have two subfolders:
   - `x`, for FF X (`FFX_Data.vbf`)
   - `x2`, for FF X-2/X-2 LM (`FFX2_Data.vbf`)
@@ -58,10 +58,10 @@ These do not belong to Fahrenheit, but are still required.
 - For example, to replace `ffx_ps2\ffx\master\jppc\battle\kernel\takara.bin`, place it in `efl\x\ffx_ps2\ffx\master\jppc\battle\kernel\takara.bin`.
 
 ### `lang`
-- Keeps localization data for your mod, to be used with Fahrenheit's localization API.
+Keeps localization data for your mod, to be used with Fahrenheit's localization API.
 - It contains **one folder per module**, named after its full type name. Each contains one or more localization data files.
 - See generally [Localization](Localization) for more details.
 
 ### `resources`
-- This folder is provided for the mod to use as it deems fit. Its contents are not prescribed in any way or form.
+This folder is provided for the mod to use as it deems fit. Its contents are not prescribed in any way or form.
 
