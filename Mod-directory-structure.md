@@ -1,4 +1,4 @@
-A Fahrenheit mod is contained in its own folder, stored under [`mods`](Directory-structure#mods) in the installation directory.
+A Fahrenheit mod is contained in its own folder, stored under [`mods`](Installation-directory-structure#mods) in the installation directory.
 
 The name of its folder **must** be exactly equal to its mod ID.
 
