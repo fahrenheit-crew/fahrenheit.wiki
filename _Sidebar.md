@@ -4,7 +4,7 @@
 - [Compatibility](Compatibility-guide)
 
 # Overview / Fahrenheit 101
-- [Installation directory structure](Installation-directory-structure)
+- [Install structure](Install-structure)
 - [Mod structure](Mod-structure)
 - [Manifests](Manifests)
 - [Localization](Localization)
