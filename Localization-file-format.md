@@ -12,6 +12,8 @@ An example is given here:
 ```
 
 > [!IMPORTANT]
-> A localization data file must be named exactly `{LANG_ID}.json`, where `{LANG_ID}` is a ISO 639 language ID. For example: `en_US.json`. 
+> A localization data file must be named exactly `{LANG_ID}.json`, where `{LANG_ID}` is a ISO 639 language ID. 
+>
+> For example: `en_US.json`, `zh_Hant.json`, `ko_KR.json`, `de_DE.json`. 
 >
 > For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).
