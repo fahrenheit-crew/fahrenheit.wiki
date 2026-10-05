@@ -29,7 +29,7 @@ Keeps mod(ule) configuration files; both user-visible and private mod settings.
 ### `crash`
 Keeps crash dumps, which contain essential debugging information about game crashes.
 - Contains **one core dump per crash** named after the time the crash occurred. 
-- When reporting an error, you will likely be expected to submit the relevant core dump.
+- When reporting an error, you will likely be expected to **submit the relevant core dump**.
 
 ### `logs`
 Keeps module logging output.
