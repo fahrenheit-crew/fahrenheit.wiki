@@ -41,7 +41,7 @@ A few examples of valid IDs:
 ### `{mod_id}.pdb`
 - Contains debugging information for the mod's DLL. This is required to properly analyze crashes.
 
-There may be supplementary files beyond this, such as the mod's dependencies. 
+There may be supplementary files and folders beyond this, such as the mod's dependencies. 
 
 These do not belong to Fahrenheit, but are still required.
 
