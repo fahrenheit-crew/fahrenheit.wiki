@@ -21,7 +21,7 @@ A few examples of valid IDs:
 
 ## Mod files
 
-> [!WARNING]
+> [!IMPORTANT]
 > **Do not** modify or delete any mod files or subfolders unless explicitly instructed to by the mod's developer.
 >
 > **Modifying mod files is strictly unsupported**. Each is necessary for a mod to properly load and function.
