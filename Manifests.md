@@ -1,5 +1,3 @@
-## Manifests
-
 Every Fahrenheit mod **must** have a manifest. It describes the mod and any specific behaviors it demands from the framework.
 
 It is a [JSON file](https://www.json.org/json-en.html) stored under the [mod's folder](Mod-directory-structure) as `{mod_id}.manifest.json`. 
