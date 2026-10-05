@@ -15,7 +15,7 @@ A few examples of valid IDs:
 - `my-very-creative-name`
 
 > [!IMPORTANT]
-> Where-ever the documentation refers to `{mod_id}`, this is what is called for.
+> Where-ever the documentation refers to `{mod_id}` or "the mod's ID", this is what is called for.
 
 ## Mod files
 
