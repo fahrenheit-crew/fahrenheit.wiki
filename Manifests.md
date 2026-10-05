@@ -1,8 +1,6 @@
 A manifest describes a mod and any specific behaviors it demands from the framework.
 
-The manifest is a [JSON file](https://www.json.org/json-en.html) containing one instance of [`FhManifest`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
-
-An example is given here:
+The manifest is a [JSON file](https://www.json.org/json-en.html) containing one instance of [`FhManifest`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs). For example:
 ```json
 {
     "Id":"fhefp",
