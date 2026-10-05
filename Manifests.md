@@ -5,7 +5,7 @@ A manifest describes a mod and any specific behaviors it demands from the framew
 >
 > A mod's manifest **must** be stored directly under its folder, with the exact name `{mod_id}.manifest.json`.
 
-The manifest is a [JSON file](https://www.json.org/json-en.html) containing one instance of `FhManifest`. See [`src/core/module.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
+The manifest is a [JSON file](https://www.json.org/json-en.html) containing one instance of [`FhManifest`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs).
 
 An example is given here:
 ```json
