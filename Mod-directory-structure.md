@@ -16,8 +16,6 @@ A few examples of valid IDs:
 
 > [!IMPORTANT]
 > Where-ever the documentation refers to `{mod_id}`, this is what is called for.
-> 
-> The name of a mod's folder, and of several files within, **must** be exactly equal to its mod ID.
 
 ## Mod files
 
