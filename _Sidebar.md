@@ -5,6 +5,6 @@
 
 # Overview / Fahrenheit 101
 - [Installation directory structure](Installation-directory-structure)
-- [Mod directory structure](Mod-directory-structure)
+- [Mod structure](Mod-structure)
 - [Manifests](Manifests)
 - [Localization](Localization)
