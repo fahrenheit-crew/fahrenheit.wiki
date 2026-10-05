@@ -36,14 +36,14 @@ For example:
 - `lang/Fahrenheit.Mods.Template.OtherModule/en_US.json`
 
 > [!IMPORTANT]
-> The folder must be named precisely after the module's full type name. For example:
+> The folder must be named precisely after the module's full type name. In the following example:
 > 
 > ```cs
 > namespace Fahrenheit.Mods.Template;
 > 
 > public class TemplateModule : FhModule {
-> // The full type name is Fahrenheit.Mods.Template.TemplateModule
 > ```
+> the full type name is `Fahrenheit.Mods.Template.TemplateModule`.
 
 > [!TIP]
 > By creating a folder for another mod's module, you can modify or even _add_ localization to other mods, as long as you follow them in the load order.
