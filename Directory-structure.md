@@ -36,7 +36,7 @@ The installation directory contains the following subdirectories:
 ### `state`
 - Keeps your global and local state, which is per-module supplementary information. 
 - Global state applies to all save games, while local state is tied to each save game.
-- Contains **one folder for global state** and **one folder for each unique save set hash**, each containing **one folder per save set**.
+- Contains **a global state folder** and **one folder for each unique save set hash**, each containing **one folder per save set**.
 
 > [!WARNING]
 > Saves and state are intrinsically paired. Deleting or modifying one without the other can cause unexpected behavior.
