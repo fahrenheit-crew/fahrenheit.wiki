@@ -2,12 +2,12 @@ A Fahrenheit mod is contained in its own folder, stored under [`mods`](Directory
 
 The name of its folder **must** be exactly equal to its mod ID.
 
-## Mod files
-
 > [!WARNING]
-> **Do not** modify or delete any mod files. Each is necessary for mod loading to properly succeed.
+> **Do not** modify or delete any mod files or subfolders unless explicitly instructed to by the mod's developer. 
 >
-> **Modifying mod files is strictly unsupported**.
+> **Modifying mod files is strictly unsupported**. Each is necessary for a mod to properly load and function.
+
+## Mod files
 
 ### `{mod_id}.manifest.json`
 - Describes the mod to Fahrenheit, allowing it to be loaded.
