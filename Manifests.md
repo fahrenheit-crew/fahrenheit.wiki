@@ -25,10 +25,10 @@ The manifest is a [JSON file](https://www.json.org/json-en.html) containing one 
 
 The Fahrenheit SDK automatically generates your mod's manifest based on details from your [C# project file](https://learn.microsoft.com/en-us/dotnet/core/project-sdk/overview#project-files) at build time.
 
-The following project file properties map to the following manifest properties:
-- `AssemblyName` -> `Id`
-- `AssemblyTitle` -> `Name`
-- `Description` -> `Desc`
+The following manifest properties map to the following project file properties:
+- `Id` -> `AssemblyName`
+- `Name` -> `AssemblyTitle`
+- `Desc` -> `Description`
 - `Authors` -> `Authors`
 - `Version` -> `InformationalVersion`
 - `Link` -> `FhManifestHomePage` if specified, otherwise `RepositoryUrl`
