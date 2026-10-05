@@ -4,9 +4,10 @@ The name of its folder **must** be exactly equal to its mod ID.
 
 ## Mod files
 
-**Do not** modify or delete any mod files. Each is necessary for mod loading to properly succeed.
-
-**Modifying mod files is strictly unsupported**.
+> [!WARNING]
+> **Do not** modify or delete any mod files. Each is necessary for mod loading to properly succeed.
+>
+> **Modifying mod files is strictly unsupported**.
 
 ### `{mod_id}.manifest.json`
 - Describes the mod to Fahrenheit, allowing it to be loaded.
