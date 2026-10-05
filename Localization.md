@@ -72,6 +72,6 @@ An example is given here:
 > - `ko-KR.json`
 > - `de-DE.json` 
 >
-> For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).\
+> For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).
 >
 > For the list of what language IDs map to the game's selection of languages, see [`src/core/i18n.cs:37-46`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n.cs#L37-L46)
