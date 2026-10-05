@@ -5,6 +5,7 @@ The name of its folder **must** be exactly equal to its mod ID.
 ## Mod files
 
 **Do not** modify or delete any mod files. Each is necessary for mod loading to properly succeed.
+
 **Modifying mod files is strictly unsupported**.
 
 ### `{mod_id}.manifest.json`
@@ -23,6 +24,8 @@ The name of its folder **must** be exactly equal to its mod ID.
 
 ### `{mod_id}.pdb`
 - Contains debugging information for the mod's DLL. This is required to properly analyze crashes.
+
+There may be supplementary files beyond this, such as the mod's dependencies. These do not belong to Fahrenheit, but are still required.
 
 ## Mod subfolders
 
