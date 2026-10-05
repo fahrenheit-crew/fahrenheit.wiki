@@ -31,9 +31,9 @@ In that folder:
 - Place localization data files within, one for each supported locale.
 
 For example: 
-- `lang/Fahrenheit.Mods.Template.TemplateModule/en_US.json`
-- `lang/Fahrenheit.Mods.Template.TemplateModule/zh_Hant.json`
-- `lang/Fahrenheit.Mods.Template.OtherModule/en_US.json`
+- `lang/Fahrenheit.Mods.Template.TemplateModule/en-US.json`
+- `lang/Fahrenheit.Mods.Template.TemplateModule/zh-Hant.json`
+- `lang/Fahrenheit.Mods.Template.OtherModule/en-US.json`
 
 > [!IMPORTANT]
 > The folder must be named precisely after the module's full type name. In the following example:
