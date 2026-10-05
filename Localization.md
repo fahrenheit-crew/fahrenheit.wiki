@@ -1,5 +1,26 @@
 ## Localization API
 
+To localize a string for the current game language or a specific one, use `FhApi.Localization.localize`. For example:
+```cs
+public class TemplateModule : FhModule {
+    public void fn() {
+        // To get your module's string with a given ID for the current game language
+        string localized_string = FhApi.Localization.localize("backup_message.doom", this);
+
+        // To get another module's string with a given ID for the current game language
+        string localized_string = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b");
+
+        // To get your module's string with a given ID for a specific language
+        string localized_string = FhApi.Localization.localize("backup_message.doom", this, "de-DE");
+
+        // To get another module's string with a given ID for a specific language
+        string localized_string = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b", null, "de-DE");
+        // or...
+        string localized_string = FhApi.Localization.localize("Fahrenheit.Mods.Template.TemplateModule.string_b", lang_id: "de-DE");
+    }
+}
+```
+
 ## Localization folder
 
 The designated location for localization file storage is your mod's [`lang`](Mod-directory-structure#lang) folder.
