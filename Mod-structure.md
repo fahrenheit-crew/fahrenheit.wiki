@@ -40,7 +40,7 @@ There may be supplementary files beyond this, such as the mod's dependencies. Th
 
 ### `lang`
 - Keeps localization data for your mod, to be used with Fahrenheit's localization API.
-- It contains **one folder per module**, named after the module's full type name. Each then contains one or more localization data files.
+- It contains **one folder per module**, named after its full type name. Each contains one or more localization data files.
 - A localization data file must be named exactly `{LANG_ID}.json`, where `{LANG_ID}` is a ISO 639 language ID. 
 - For the list of recognized language IDs, see [`src/core/i18n_cctor.cs`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/i18n_cctor.cs).
 - {LINK LOCALIZATION FILE FORMAT TBD}
