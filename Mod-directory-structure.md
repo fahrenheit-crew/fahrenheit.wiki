@@ -7,7 +7,12 @@ This entry describes its basic building blocks.
 The most basic property of any Fahrenheit mod is its ID. A mod's ID:
 - **Must** be globally unique.
 - **Must not** be changed once chosen.
-- **Must not** contain characters that would be invalid in a Windows path string.
+- **Must not** contain spaces or characters that would be invalid in a Windows path string.
+
+A few examples of valid IDs:
+- `myname.mymod`
+- `mymod5000`
+- `my-very-creative-name`
 
 > [!IMPORTANT]
 > Where-ever the documentation refers to `{mod_id}`, this is what is called for.
