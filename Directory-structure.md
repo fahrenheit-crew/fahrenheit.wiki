@@ -33,6 +33,7 @@ The installation directory contains the following subdirectories:
 ### `saves`
 - Keeps your save sets, which keep your save games.
 - Contains **one folder for each unique save set hash**, each of which contains **one folder per save set**.
+- Beneath the set folder, the layout is identical to the game's default save directory.
 ### `state`
 - Keeps your global and local state, which is per-module supplementary information. 
 - Global state applies to all save games, while local state is tied to each save game.
