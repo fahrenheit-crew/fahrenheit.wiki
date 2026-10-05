@@ -30,6 +30,7 @@ The installation directory contains the following subdirectories:
 - Keeps your mods.
 - Contains **one folder per mod**, plus a **load order file**.
 - Fahrenheit will not start without the load order file. Do not delete it.
+- For an individual mod's structure, see [Mod directory structure](Mod-directory-structure).
 ### `saves`
 - Keeps your save sets, which keep your save games.
 - Contains **one folder for each unique save set hash**, each of which contains **one folder per save set**.
