@@ -35,6 +35,11 @@ The following project file properties map to the following manifest properties:
 - `Link` -> `FhManifestHomePage` if specified, otherwise `RepositoryUrl`
 - `Flags` -> `FhManifestFlags`
 
+> [!IMPORTANT]
+> It is advisable that you provide all attributes, but the only mandatory ones are `AssemblyName` and `FhManifestFlags`.
+>
+> The `AssemblyName` **must** be exactly equal to the mod's ID.
+
 For example, the manifest above was generated from the following project file:
 ```xml
 <Project Sdk="Fahrenheit.Sdk/1.0.0-alpha12">
