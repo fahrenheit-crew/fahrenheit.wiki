@@ -58,7 +58,7 @@ It can have two subfolders:
 
 Each of these is taken as the root of their respective VBF. From them, mirror the folder and file paths of the VBF. For example: 
 - `ffx_ps2\ffx\master\jppc\battle\kernel\takara.bin` -> `efl\x\ffx_ps2\ffx\master\jppc\battle\kernel\takara.bin`
-- `ffx_ps2\ffx2\master\new_uspc\battle\kernel\a_ability.bin` -> `efl\x2\ffx_ps2\ffx2\master\new_uspc\battle\kernel\a_ability.bin`
+- `ffx_ps2\ffx2\master\new_uspc\menu\menutb.bin` -> `efl\x2\ffx_ps2\ffx2\master\new_uspc\menu\menutb.bin`
 
 
 ### `lang`
