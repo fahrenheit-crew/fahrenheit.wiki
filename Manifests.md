@@ -10,7 +10,6 @@ The manifest is a [JSON file](https://www.json.org/json-en.html) containing one 
     "Version":"1.0.0-alpha+4a034aea570583ecda7ff74df17944570594139d",
     "Link":"https://github.com/fahrenheit-crew/fh-mods-efp",
     "Dependencies":[],
-    "LoadAfter":[],
     "Flags":"NONE"
 }
 ```
