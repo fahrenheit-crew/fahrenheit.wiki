@@ -26,7 +26,7 @@ If you see a UAC icon (little blue shield) over your game executable:
 ## Other tools
 
 ### ffgriever's [External File Loader for FFX/FFX-2](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/150)
-- You may encounter undefined behavior because Fahrenheit has an integrated external file loader.
+You may encounter undefined behavior because Fahrenheit has an integrated external file loader.
 
 EFL mods are trivially convertible to Fahrenheit format. We strongly recommend that you do so and use the integrated EFL.
 
@@ -36,11 +36,11 @@ We strongly recommend that you use mainline [Special K](https://github.com/Speci
 UnX has no functionality that cannot be replicated with a Fahrenheit mod.
 
 ### [Special K](https://github.com/SpecialKO/SpecialK)
-- `v1.0.0-alpha12` and later: You **must** pass `--extdbg` in the SK(IF) launch options when launching Fahrenheit.
+You **must** pass `--extdbg` in the SK(IF) launch options when launching Fahrenheit.
 
 If you do not, the game will deadlock on boot because both SK and Fahrenheit attempt to act as symbol and crash handlers.
 
 ### [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/)
-- You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Compatibility properties`.
+You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Compatibility properties`.
 
 If you do not, Fahrenheit's user interface will not display, making you unable to save/load and interact with mods.
