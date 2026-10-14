@@ -2,6 +2,9 @@ Functions in the game and other libraries are called and hooked using [`FhCallHa
 
 This page describes the mechanics of their use.
 
+## Call handle types
+
+
 ## The call library
 Call handles are obtained through Fahrenheit's call library, `FhCall`.
 
