@@ -38,7 +38,7 @@ public override bool init(FhModContext mod_context, FileStream global_state_file
     return FhCall.CDfileSize_PC.hook(this, h_fsize_pc);
 }
 ``` 
-Hooks, in the vast majority of cases, execute in load order.
+Hooks, with rare exceptions, execute in load order.
 
 Hook methods:
 - **Must** be decorated with the correct [`[UnmanagedCallConv]`](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedcallconvattribute?view=net-10.0#examples) attribute.
