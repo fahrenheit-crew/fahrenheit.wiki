@@ -4,8 +4,9 @@
 - [Compatibility](Compatibility-guide)
 
 # System overview
-- [Modules](Modules)
 - [Manifests](Manifests)
+- [Modules](Modules)
+- [Initialization](Initialization)
 - [Localization](Localization)
 - [Install directory structure](Install-directory-structure)
 - [Mod directory structure](Mod-directory-structure)
