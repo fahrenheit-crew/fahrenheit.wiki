@@ -98,7 +98,7 @@ byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 
 ## Hooking
 To hook a call through a handle, use the `hook(FhModule, T hook_method)` method. 
 
-You **must** do so in your module's initializer. See [Startup](Startup).
+As explained in [Startup](Startup), you **must** do so in your module's initializer.
 
 For example:
 ```cs
