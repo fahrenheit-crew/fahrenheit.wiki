@@ -28,7 +28,7 @@ It is divided as such:
 ## Calling a function
 
 ## Hooking
-Use the `hook(FhModule, T)` method. You must do so in your module's initializer. See [Startup](Startup).
+Use the `hook(FhModule, T)` method. You **must** do so in your module's initializer. See [Startup](Startup).
 
 For example:
 ```cs
