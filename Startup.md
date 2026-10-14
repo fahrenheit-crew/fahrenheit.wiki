@@ -5,6 +5,8 @@ It is important to understand which actions are valid to take at which time.
 ### Construction
 Construction, true to its name, is the stage at which module constructors run.
 
+Thus, all of the aforementioned applies to your module's constructor, and any methods it calls.
+
 During construction, you **must**:
 - Initialize your module's local variables.
 - If your module has settings, create an instance of its `FhSettingProvider<T>`. See [Settings](Settings).
@@ -15,16 +17,17 @@ During construction, you **cannot**:
 - Call any member or method of `FhApi`.
 
 ### Initialization
-Initialization, true to its name, is the stage at which modules' `init` methods run. It has several special properties.
+Initialization, true to its name, is the stage at which modules' `init` methods run.
 
 During initialization, you **must**:
 - Subscribe to any events you wish to respond to.
+- Hook game functions.
 
 During initialization, you **can**:
-- Link with other modules.
+- Use module handles, and interact with other modules.
 
 > [!IMPORTANT]
 > All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
 
 During initialization, you **cannot**:
-- Call or hook game functions.
+- Call game functions.
