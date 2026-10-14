@@ -27,9 +27,15 @@ During initialization, you **cannot**:
 During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
 - Call any member or method of `FhApi`.
+- Access your global state. See [State](State#Global-state).
 
 After initialization, you **can**:
 - Use method handles to call game functions.
 
 > [!IMPORTANT]
 > All modules have loaded by initialization time. If a module is not loaded by then, it never will be.
+>
+> If you want to store a module for later use, you should obtain it at initialization time and keep it.
+
+> [!IMPORTANT]
+> I
