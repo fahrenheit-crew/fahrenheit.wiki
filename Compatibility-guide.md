@@ -6,6 +6,10 @@ Fahrenheit only works with **genuine, original Steam copies** of the [Final Fant
 
 We offer **no support**, and provide **no guarantee of functionality** for any other variants of this game.
 
+Specific version support:
+- `alpha11` and previous **only** supports the 2019 Steam update.
+- `alpha12` and onwards **only** support the latest Steam update (Oct 1st, '26).
+
 > [!NOTE]
 > Fahrenheit does not check the game's version or provenance. However, it relies on the game binary's _exact_ layout.
 >
