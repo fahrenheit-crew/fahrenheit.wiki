@@ -6,7 +6,7 @@
 # System overview
 - [Manifests](Manifests)
 - [Modules](Modules)
-- [Initialization](Initialization)
+- [Startup](Startup)
 - [Localization](Localization)
 - [Install directory structure](Install-directory-structure)
 - [Mod directory structure](Mod-directory-structure)
