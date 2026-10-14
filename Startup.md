@@ -21,11 +21,12 @@ During initialization, you **must**:
 - Subscribe to any events you wish to respond to.
 - Hook game functions.
 
-During initialization, you **can**:
-- Use module handles, and hence interact with other modules.
-> [!IMPORTANT]
-> All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
-- Call any member or method of `FhApi`.
-
 During initialization, you **cannot**:
 - Call game functions.
+
+Starting from initialization, you **can**:
+- Use module handles, and hence interact with other modules.
+- Call any member or method of `FhApi`.
+
+> [!IMPORTANT]
+> All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
