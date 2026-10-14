@@ -36,7 +36,7 @@ public sealed class ExampleModule2 : FhModule {
 Your module will be automatically loaded and constructed when a supported game is started.
 
 > [!IMPORTANT]
-> **Never** construct your own instances of modules. 
+> You **must not** construct your own instances of modules. 
 >
 > From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute.
 > 
