@@ -24,7 +24,7 @@ represents a function returning `nint`, with one `int` argument, and `__cdecl` c
 > A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
 
 ### Call location
-A function's location is expressed by a `FhCallLocation`.
+A function's location is expressed by a [`FhCallLocation`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/handles.cs#L59).
 
 Several types of functions can be targeted depending on the constructor you use:
 | `FhCallLocation` constructor | Call type                 |
