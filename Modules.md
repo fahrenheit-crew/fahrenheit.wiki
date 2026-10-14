@@ -59,6 +59,6 @@ if (h_one.try_get_module(out ModuleThatDoesThings?     m_one) &&
 ```
 
 > [!IMPORTANT]
-> Always use handles to refer to other modules. They allow you to deal with their potential absence gracefully.
+> **Always** use handles to refer to other modules. They allow you to deal with their potential absence gracefully.
 >
 > Due to the aforementioned ability of modules to only load in selected games, you **must not** assume that a mod being loaded means all of its modules are as well.
