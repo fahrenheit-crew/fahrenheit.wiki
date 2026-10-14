@@ -5,6 +5,8 @@ This page describes where to find them and how to use them.
 ## Call prerequisites
 To obtain a call handle, two pieces of information are needed: its _signature_ and _location_.
 
+Put simply, a signature says _what_ you are calling, and the location says _where_ that something is.
+
 ### Call signature
 The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunction of a function's:
 - calling convention
@@ -20,8 +22,6 @@ represents a function returning `nint`, with one `int` argument, and `__cdecl` c
 
 > [!IMPORTANT]
 > A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
->
->
 
 ### Call location
 A function's location is expressed by a `FhCallLocation`.
@@ -35,6 +35,11 @@ Several types of functions can be targeted depending on the constructor you use:
 | (`nint`)                     | A function at an absolute address, ex. an object's vftable. |
 
 A call location targeting an identical function pair will pick the correct function based on the currently active game.
+
+For example:
+```cs
+
+```
 
 ## Call library
 To avoid the need to painstakingly find this information by hand, Fahrenheit provides a _call library_, `FhCall`. 
