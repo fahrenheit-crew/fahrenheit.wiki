@@ -13,31 +13,27 @@ Beyond being organizational scopes, modules possess the following properties:
 A valid module has only two basic requirements.
 - It **must** have exactly one, public, parameterless constructor.
 - It **must** implement the `init` method. See [Initialization](Initialization).
+- It **must** have the `FhLoad` attribute applied declaring which games it supports.
 
 For example:
 ```cs
-// A perfectly valid, minimal module that does nothing.
+// A perfectly valid, minimal module that does nothing, loadable in all three games.
 [FhLoad(FhGameId.FFX | FhGameId.FFX2 | FhGameId.FFX2LM)]
 public sealed class ExampleModule : FhModule {
     public override bool init(FhModContext mod_context, FileStream global_state_file) {
         return true;
     }
 }
-```
 
-### Loading and initialization
-For a module to be loaded, apply the [`FhLoad`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games it supports. For example:
-```cs
-// Will be loaded in all three games.
-[FhLoad(FhGameId.FFX | FhGameId.FFX2 | FhGameId.FFX2LM)]
-public sealed class ModuleThatDoesThings : FhModule { }
-
-// Will be loaded only in FF X.
+// The same, but loadable only in FF X.
 [FhLoad(FhGameId.FFX)]
-public sealed class ModuleThatAlsoDoesThings : FhModule { }
+public sealed class ExampleModule2 : FhModule {
+    public override bool init(FhModContext mod_context, FileStream global_state_file) {
+        return true;
+    }
+}
 ```
-
-If the appropriate game is launched, Fahrenheit will instantiate the module.
+Your module will be automatically loaded and constructed when a supported game is started.
 
 ### Communicating with other modules
 
