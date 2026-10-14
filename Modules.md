@@ -41,7 +41,9 @@ if (h_one.try_get_module(out ModuleThatDoesThings?     m_imgui) &&
 ```
 
 > [!IMPORTANT]
-> You **must not** construct your own instances of modules. From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute. 
+> You **must not** construct your own instances of modules. 
+>
+> From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute. 
 >
 > Furthermore, you **must not** assume that a DLL containing a given module was actually loaded.
 >
