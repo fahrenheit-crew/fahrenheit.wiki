@@ -15,7 +15,7 @@ During construction, you **cannot**:
 - Call any member or method of `FhApi`.
 
 ## Initialization
-Construction is the stage at which a module's `init` method runs. These restrictions apply to it, and anything it calls.
+Initialization is the stage at which a module's `init` method runs. These restrictions apply to it, and anything it calls.
 
 During initialization, you **must**:
 - Subscribe to any events you wish to respond to.
