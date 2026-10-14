@@ -1,6 +1,13 @@
 Functions in the game and other libraries are called and hooked using [`FhCallHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/handles.cs#L248). 
 
-This page describes the mechanics of their use.
+This page describes where to find them and how to use them.
+
+## Call type
+To obtain the handle for a call, its signature must be specified. 
+
+The _signature_ is a conjunction of a function's calling convention, return types, and argument types.
+
+In C#, the signature is provided by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/), which is the `T` in `FhCallHandle<T>`.
 
 ## Call location
 To obtain a handle for a call, its location must be specified in a `FhCallLocation`.
