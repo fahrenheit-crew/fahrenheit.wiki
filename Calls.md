@@ -5,7 +5,7 @@ This page describes the mechanics of their use.
 ## Call handle types
 
 
-## The call library
+## Call library
 Call handles are obtained through Fahrenheit's call library, `FhCall`.
 
 It is divided as such:
@@ -28,3 +28,13 @@ It is divided as such:
 ## Calling a function
 
 ## Hooking, and chaining from hooks
+Use the `hook(FhModule, T)` method. Except in one specific case, you must do so in your module's initializer. See [Startup](Startup).
+
+For example:
+```cs
+public override bool init(FhModContext mod_context, FileStream global_state_file) {
+    something_else();
+
+    return FhCall.fiosUnifyFilename.hook(this, h_fiosUnifyFilename);
+}
+``` 
