@@ -28,7 +28,7 @@ It is divided as such:
 ## Calling a function
 
 ## Hooking, and chaining from hooks
-Use the `hook(FhModule, T)` method. Except in one specific case, you must do so in your module's initializer. See [Startup](Startup).
+Use the `hook(FhModule, T)` method. You must do so in your module's initializer. See [Startup](Startup).
 
 For example:
 ```cs
@@ -38,3 +38,9 @@ public override bool init(FhModContext mod_context, FileStream global_state_file
     return FhCall.fiosUnifyFilename.hook(this, h_fiosUnifyFilename);
 }
 ``` 
+
+> [!IMPORTANT]
+> There is a limited exception to the rule that hooking must be done in a module's initializer.
+>
+> **If and only if** there are no hooks on a function when the initialization phase of startup has finished, it may be hooked at any later point.
+> **However**, such late hooks execute in insertion order, **not** in load order.
