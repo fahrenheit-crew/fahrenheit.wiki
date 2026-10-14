@@ -20,7 +20,7 @@ internal delegate nint d_CDfileSize_PC(int arg1);
 ```
 represents a function returning `nint`, with one `int` argument, and `__cdecl` calling convention.
 
-> [!IMPORTANT]
+> [!TIP]
 > A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
 
 ### Call location
