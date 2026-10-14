@@ -19,7 +19,7 @@ Initialization is the stage at which a module's `init` method runs. These restri
 
 During initialization, you **must**:
 - Subscribe to any events you wish to respond to.
-- Hook game functions.
+- Hook game functions. See [Method handles](Method-handles).
 
 During initialization, you **cannot**:
 - Call game functions.
