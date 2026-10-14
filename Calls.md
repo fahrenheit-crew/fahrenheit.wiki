@@ -137,9 +137,9 @@ For example:
 ```cs
 [UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )]
 private nint h_fsize_pc(int arg1) {
-    // ...
-    nint rv = FhCall.CDfileSize_PC.chain_from(h_fsize_pc).fnptr!(arg1); // <---
-    // ...
+    // The subsequent function will be executed- the next hook
+    // if there is one, or the original if none remain.
+    nint rv = FhCall.CDfileSize_PC.chain_from(h_fsize_pc).fnptr!(arg1);
 }
 ```
 > [!IMPORTANT]
