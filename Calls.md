@@ -2,14 +2,20 @@ Functions in the game and other libraries are called and hooked using [`FhCallHa
 
 This page describes where to find them and how to use them.
 
-## Call type
+## Call prerequisites
+
+To call a function, two pieces of information are needed:
+- The function's signature.
+- The function's location.
+
+### Call type
 To obtain the handle for a call, its signature must be specified. 
 
 The _signature_ is a conjunction of a function's calling convention, return types, and argument types.
 
 In C#, the signature is provided by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/), which is the `T` in `FhCallHandle<T>`.
 
-## Call location
+### Call location
 To obtain a handle for a call, its location must be specified in a `FhCallLocation`.
 
 Several types of functions can be targeted depending on the constructor you use:
@@ -23,6 +29,10 @@ Several types of functions can be targeted depending on the constructor you use:
 A call location targeting an identical function pair will pick the correct function based on the currently active game.
 
 ## Call library
+To avoid the need for users painstakingly finding this information by hand, Fahrenheit provides a _call library_. 
+
+It contains location information for _all_ functions in both FF X and X-2/LM, as well as signature information for functions that have been manually reversed.
+
 Call handles are obtained through Fahrenheit's call library, `FhCall`.
 
 It is divided as such:
