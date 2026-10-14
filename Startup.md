@@ -22,7 +22,7 @@ Initialization is the stage at which a module's `init` method runs. These restri
 - Use method handles to hook, but not call, game functions.
 
 During initialization, you **cannot**:
-- Call game functions.
+- Use method handles to call game functions.
 
 During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
