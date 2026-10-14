@@ -50,8 +50,8 @@ To retrieve an instance of another module at runtime safely, use a [`FhModuleHan
 FhModuleHandle<ModuleThatDoesThings>     h_one = new(this);
 FhModuleHandle<ModuleThatAlsoDoesThings> h_two = new(this);
 
-if (h_one.try_get_module(out ModuleThatDoesThings?     m_imgui) && 
-    h_two.try_get_module(out ModuleThatAlsoDoesThings? m_resload)) 
+if (h_one.try_get_module(out ModuleThatDoesThings?     m_one) && 
+    h_two.try_get_module(out ModuleThatAlsoDoesThings? m_two)) 
 {
     // If the call succeeds, you may store the returned
     // modules and use them as you see fit.
