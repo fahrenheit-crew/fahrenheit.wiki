@@ -35,9 +35,9 @@ FhModuleHandle<ModuleThatAlsoDoesThings> h_two = new(this);
 if (h_one.try_get_module(out ModuleThatDoesThings?     m_imgui) && 
     h_two.try_get_module(out ModuleThatAlsoDoesThings? m_resload)) 
 {
-
+    // If the call succeeds, you may store the returned
+    // modules and use them as you see fit.
 }
-//
 ```
 
 > [!IMPORTANT]
