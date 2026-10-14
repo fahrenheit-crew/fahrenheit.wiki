@@ -10,7 +10,7 @@ During construction, you **must**:
 - If your module has settings, create an instance of its `FhSettingProvider<T>`. See [Settings](Settings).
 
 During construction, you **cannot**:
-- Use module handles, and interact with other modules.
+- Use module handles, and hence interact with other modules.
 - Call or hook game functions.
 - Call any member or method of `FhApi`.
 
@@ -22,7 +22,7 @@ During initialization, you **must**:
 - Hook game functions.
 
 During initialization, you **can**:
-- Use module handles, and interact with other modules.
+- Use module handles, and hence interact with other modules.
 > [!IMPORTANT]
 > All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
 - Call any member or method of `FhApi`.
