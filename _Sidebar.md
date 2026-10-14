@@ -10,4 +10,4 @@
 - [State](State)
 - [Localization](Localization)
 - [Install directory structure](Install-directory-structure)
-- [Mod directory structure](Mod-directory-structure)
+- [Mod structure](Mod-structure)
