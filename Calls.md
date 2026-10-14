@@ -77,8 +77,13 @@ Use the `fnptr` method. The return type and arguments depend on the call's signa
 
 For example:
 ```cs
-byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 0);
+//[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+// internal delegate void d_SaveDataGetLoc(int arg1, byte* arg2);
 FhCall.SaveDataGetLoc.fnptr!(0x4C1, ptr_lm_location_prefix_encoded);
+
+// [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+// public delegate byte* d_AtelGetSaveDicName(ushort arg1, uint arg2);
+byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 0);
 ```
 
 ## Hooking
