@@ -18,6 +18,8 @@ The module may store the handle and use this file as it deems fit. The format of
 ## Local state
 Local state is loaded and saved alongside a save game. It allows per-save data to be stored without modifying the save itself.
 
+The format of local state is not prescribed. A mod may write whatever it deems fit into the file.
+
 To use local state, a module must implement the `load_local_state` and `save_local_state` callbacks. For example:
 ```cs
 public override void save_local_state(FileStream local_state_file) {
@@ -34,8 +36,6 @@ public override void load_local_state(FileStream local_state_file, FhLocalStateI
 These callbacks:
 - **Must not** throw. Faults and exceptions **must** be handled.
 - **Must not** store the `local_state_file` handle. The framework closes it after the callback completes.
-
-The format of local state is not prescribed. A mod may write whatever it deems fit into the file.
 
 ## Local state versioning
 When loading local state, a supplementary `FhLocalStateInfo` is provided. 
