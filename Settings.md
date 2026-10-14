@@ -30,7 +30,7 @@ public sealed class MyModule : FhModule
 ```    
 
 There are three requirements for setting providers:
-- `FhSettingProvider **must** be derived by only one class for a given module.
+- `FhSettingProvider` **must** be derived by only one class for a given module.
 - An instance of that class **must** be created in the module's constructor. See [Startup](Startup).
 - In the `get` method, it **must** return the settings it wishes to expose through the mod configuration UI, in display order.
 
