@@ -4,10 +4,10 @@
 - [Compatibility](Compatibility-guide)
 
 # System overview
+- [Mod structure](Mod-structure)
 - [Manifests](Manifests)
 - [Modules](Modules)
 - [Startup](Startup)
 - [State](State)
 - [Localization](Localization)
-- [Install directory structure](Install-directory-structure)
-- [Mod structure](Mod-structure)
+- [Install structure](Install-structure)
