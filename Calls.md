@@ -3,20 +3,23 @@ Functions in the game and other libraries are called and hooked using [`FhCallHa
 This page describes where to find them and how to use them.
 
 ## Call prerequisites
+To obtain a call handle, two pieces of information are needed: its _signature_ and _location_.
 
-To call a function, two pieces of information are needed:
-- The function's signature.
-- The function's location.
+### Call signature
+The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunction of a function's calling convention, return types, and argument types.
 
-### Call type
-To obtain the handle for a call, its signature must be specified. 
+A function's signature is expressed by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/). For example:
 
-The _signature_ is a conjunction of a function's calling convention, return types, and argument types.
+```cs
 
-In C#, the signature is provided by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/), which is the `T` in `FhCallHandle<T>`.
+```
+> [!IMPORTANT]
+> A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
+>
+>
 
 ### Call location
-To obtain a handle for a call, its location must be specified in a `FhCallLocation`.
+A function's location is expressed by a `FhCallLocation`.
 
 Several types of functions can be targeted depending on the constructor you use:
 | `FhCallLocation` constructor | Call type                 |
