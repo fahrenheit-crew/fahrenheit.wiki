@@ -12,7 +12,7 @@ During construction, you **must**:
 - If your module has settings, create an instance of its `FhSettingProvider<T>`. See [Settings](Settings).
 
 During construction, you **cannot**:
-- Link with other modules.
+- Use module handles, and interact with other modules.
 - Call or hook game functions.
 - Call any member or method of `FhApi`.
 
