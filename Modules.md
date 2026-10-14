@@ -9,7 +9,7 @@ Beyond being organizational scopes, modules possess the following properties:
 - Each gets its own log file.
 - Each gets to specify the games it supports.
 
-### Basic requirements
+## Basic requirements
 A valid module has three basic requirements.
 - It **must** have exactly one, public, parameterless constructor.
 - It **must** implement the `init` method. See [Startup](Startup).
@@ -42,7 +42,7 @@ Your module will be automatically loaded and constructed when a supported game i
 > 
 > Read below for how to obtain instances of other modules at runtime.
 
-### Communicating with other modules
+## Communicating with other modules
 
 To retrieve an instance of another module at runtime safely, use a [`FhModuleHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/handles.cs). For example:
 
