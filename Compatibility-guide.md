@@ -31,9 +31,11 @@ You may encounter undefined behavior because Fahrenheit has an integrated extern
 EFL mods are trivially convertible to Fahrenheit format. We strongly recommend that you do so and use the integrated EFL.
 
 ### [Untitled Project X](https://github.com/Kaldaien/UnX)
-We strongly recommend that you use mainline [Special K](https://github.com/SpecialKO/SpecialK) instead. 
+To the best of our knowledge, this mod is no longer supported by its creator.
 
-UnX has no functionality that cannot be replicated with a Fahrenheit mod.
+We will not offer support for any unofficial continuations thereof. Use mainline Special K instead.
+
+UnX has no functionality which is not replicable by a Fahrenheit mod.
 
 ### [Special K](https://github.com/SpecialKO/SpecialK)
 You **must** pass `--extdbg` in the SK(IF) launch options when launching Fahrenheit.
