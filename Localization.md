@@ -1,4 +1,4 @@
-Fahrenheit mods can be localized into a number of languages, and automatically adjust to the active game language or a user-provided one.
+Fahrenheit mods can use the localization system to automatically adjust to the active game language or a user-provided one.
 
 ## Localization API
 
