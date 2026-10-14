@@ -11,7 +11,7 @@ Beyond being organizational scopes, modules possess the following properties:
 
 ### Loading and initialization
 
-For a module to be loaded, it must be decorated with the [`FhLoad`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games it supports. For example:
+For a module to be loaded, apply the [`FhLoad`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games it supports. For example:
 ```cs
 // Will be loaded in all three games.
 [FhLoad(FhGameId.FFX | FhGameId.FFX2 | FhGameId.FFX2LM)]
