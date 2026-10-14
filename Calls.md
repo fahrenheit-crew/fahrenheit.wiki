@@ -73,7 +73,7 @@ and has call handles for _all_ functions in both FF X and X-2/LM, divided as suc
 > Raise an issue or contact us directly if you need a function to be reversed.
 
 ## Calling a function
-To call through the handle, use the `fnptr` method. The return type and arguments depend on the call's signature.
+You can call a function you have a `FhCallHandle<T>` to through its `fnptr`.
 
 For example:
 ```cs
@@ -96,7 +96,9 @@ byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 
 > If you want to only call if the method was found, use `fnptr?.Invoke()` instead.
 
 ## Hooking
-To hook a call through a handle, use `hook(FhModule, T hook_method)`. You **must** do so in your module's initializer. See [Startup](Startup).
+To hook a call through a handle, use the `hook(FhModule, T hook_method)` method. 
+
+You **must** do so in your module's initializer. See [Startup](Startup).
 
 For example:
 ```cs
