@@ -11,7 +11,7 @@ Beyond being organizational scopes, modules possess the following properties:
 
 ### Interacting with modules
 
-For a module to be loaded by the framework, it must be decorated with the [FhLoad](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute. That attribute specifies which games the module supports. 
+For a module to be loaded by the framework, it must be decorated with the [FhLoad](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games the module supports. 
 
 If the correct game is launched, exactly one instance of the module will be instantiated.
 
