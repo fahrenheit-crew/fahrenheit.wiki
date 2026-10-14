@@ -51,8 +51,7 @@ Keeps your save sets, which keep your save games.
 - Beneath the set folder, the layout is identical to the game's default save directory.
 
 ### `state`
-Keeps your global and local state, which is per-module supplementary information. 
-- Global state applies at all times, while local state is tied to individual saves.
+Keeps your global and local state, which is per-module supplementary information. See [State](State).
 - Contains **a global state folder** and **one folder for each unique save set hash**, each containing **one folder per save set**.
 
 > [!IMPORTANT]
