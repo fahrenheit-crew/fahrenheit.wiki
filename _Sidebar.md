@@ -9,6 +9,7 @@
 - [Modules](Modules)
 - [Startup](Startup)
 - [State](State)
+- [Settings](Settings)
 - [Calls](Calls)
 - [Localization](Localization)
 - [Install structure](Install-structure)
