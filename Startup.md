@@ -12,7 +12,7 @@ During construction, you **must**:
 During construction, you **cannot**:
 - Link with other modules.
 - Call or hook game functions.
-- Utilize any member or method of `FhApi`.
+- Call any member or method of `FhApi`.
 
 ### Initialization
 Initialization, true to its name, is the stage at which modules' `init` methods run. It has several special properties.
