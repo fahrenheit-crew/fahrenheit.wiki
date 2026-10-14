@@ -33,7 +33,7 @@ EFL mods are trivially convertible to Fahrenheit format. We strongly recommend t
 ### [Untitled Project X](https://github.com/Kaldaien/UnX)
 To the best of our knowledge, this mod is no longer supported by its creator.
 
-We will not offer support for any unofficial continuations thereof. Use mainline Special K instead.
+We will therefore not offer support. Use mainline Special K instead, which we ensure compatibility with.
 
 UnX has no functionality which is not replicable by a Fahrenheit mod.
 
