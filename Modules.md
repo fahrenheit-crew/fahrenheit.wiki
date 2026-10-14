@@ -35,6 +35,13 @@ public sealed class ExampleModule2 : FhModule {
 ```
 Your module will be automatically loaded and constructed when a supported game is started.
 
+> [!IMPORTANT]
+> **Never** construct your own instances of modules. 
+>
+> From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute.
+> 
+> Read below for how to obtain instances of other modules at runtime.
+
 ### Communicating with other modules
 
 To retrieve an instance of another module at runtime safely, use a [`FhModuleHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/handles.cs). For example:
@@ -53,9 +60,5 @@ if (h_one.try_get_module(out ModuleThatDoesThings?     m_imgui) &&
 
 > [!IMPORTANT]
 > Always use handles to refer to other modules. They allow you to deal with their potential absence gracefully.
->
-> **Never** construct your own instances of modules. 
->
-> From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute. 
 
 
