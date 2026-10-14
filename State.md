@@ -2,6 +2,11 @@ State is arbitrary data [modules](Modules) may save between game sessions. It co
 - Global state, applicable at all times
 - Local state, specific to each save file
 
+> [!IMPORTANT]
+> **Never** store your mod's data directly in the save file, or in arbitrary other files. 
+>
+> **Always** use global and local state for data storage.
+
 ## Global state
 In its [`init`](Startup#Initialization) method, each module receives a `FileStream` of their global state file.
 
@@ -34,8 +39,3 @@ These callbacks:
 When loading local state, a supplementary `FhLocalStateInfo` is provided. 
 
 This structure contains the manifest `Version` of your mod that last wrote that state file. You may use this information to safely handle updating the format of your state file, or refuse to load it altogether.
-
-> [!IMPORTANT]
-> **Never** store your mod's data directly in the save file, or in arbitrary other files. 
->
-> **Always** use global and local state for data storage.
