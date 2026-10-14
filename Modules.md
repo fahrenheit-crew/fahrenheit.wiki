@@ -60,5 +60,3 @@ if (h_one.try_get_module(out ModuleThatDoesThings?     m_one) &&
 
 > [!IMPORTANT]
 > Always use handles to refer to other modules. They allow you to deal with their potential absence gracefully.
-
-
