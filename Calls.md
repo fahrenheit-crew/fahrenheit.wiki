@@ -12,10 +12,12 @@ The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunctio
 - argument count and types.
 
 A function's signature is expressed by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/). For example:
-
 ```cs
-
+[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+internal delegate nint d_CDfileSize_PC(int arg1);
 ```
+represents a function returning `nint`, with one `int` argument, and `__cdecl` calling convention.
+
 > [!IMPORTANT]
 > A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
 >
