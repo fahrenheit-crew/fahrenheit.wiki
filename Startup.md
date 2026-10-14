@@ -7,11 +7,11 @@ Construction is the stage at which a module's constructor runs. These restrictio
 
 During construction, you **must**:
 - Initialize your module's local variables.
-- If your module has settings, create an instance of its `FhSettingProvider<T>`. See [Settings](Settings).
+- If your module has [settings](Settings), create an instance of its `FhSettingProvider<T>`.
 
 During construction, you **cannot**:
 - Use module handles, and hence interact with other modules.
-- Use method handles, and hence call or hook game functions. See [Method handles](Method-handles).
+- Use [method handles](Method-handles), and hence call or hook game functions.
 - Call any member or method of `FhApi`.
 
 ## Initialization
@@ -27,7 +27,7 @@ During initialization, you **cannot**:
 During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
 - Call any member or method of `FhApi`.
-- Access your module's global state. See [State](State#Global-state).
+- Access your module's [global state](State#Global-state).
 
 After initialization, you **can**:
 - Use method handles to call game functions.
