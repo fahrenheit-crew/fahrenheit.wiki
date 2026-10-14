@@ -49,7 +49,7 @@ For example:
 ```cs
 [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
 internal delegate nint d_CDfileSize_PC(int arg1);
-internal static FhMethodHandle<d_CDfileSize_PC> CDfileSize_PC
+internal static FhMethodHandle<d_CDfileSize_PC> CDfileSize_PC => // ...
 
 // CallConvs equal to [UnmanagedFunctionPointer] of delegate
 [UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )] 
