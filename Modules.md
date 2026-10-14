@@ -5,7 +5,7 @@ Mods, unless purely file-based, consist of anywhere from one to an unlimited num
 Modules may retrieve instances of each other at runtime and interact with each other.
 
 Beyond being organizational scopes, modules possess the following properties:
-- Each gets its own [global and local state](State).
+- Each gets its own global and local state. See [State](State).
 - Each gets its own log file.
 - Each gets to specify the games it supports.
 
