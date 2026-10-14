@@ -1,4 +1,4 @@
-A module is a class deriving from [`FhModule`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/module.cs). They are the basic unit of functionality and organization in Fahrenheit mods.
+A module is a class deriving from [`FhModule`](https://github.com/fahrenheit-crew/fahrenheit/blob/ee0d0f9dc3d8e4ca7315cec3ebc834445721ee05/src/core/module.cs#L76). They are the basic unit of functionality and organization in Fahrenheit mods.
 
 ## Basic properties and purpose
 Mods, unless purely file-based, consist of anywhere from one to an unlimited number of modules. They allow you to split the combined functionality of your mods into smaller, legible, reusable pieces.
