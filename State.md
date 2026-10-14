@@ -36,7 +36,9 @@ These callbacks:
 - **Must not** store the `local_state_file` handle. The framework closes it after the callback completes.
 
 ## Local state versioning
-When loading local state, a supplementary `FhLocalStateInfo` is provided. This structure contains the manifest `Version` of your mod that last wrote that state file. 
+When loading local state, a supplementary `FhLocalStateInfo` is provided. 
+
+This structure contains the manifest `Version` of your mod that last wrote that state file. 
 
 > [!TIP]
 > You may use this information to safely handle updating the format of your state file, or refuse to load it altogether.
