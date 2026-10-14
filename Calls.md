@@ -13,8 +13,7 @@ It is divided as such:
 | Exclusive to FF X-2 and LM  | `Fahrenheit.FFX2.FhCall`  |
 
 > [!IMPORTANT]
-> A function is considered 'identical in both games' only if all of its instructions
-> **and** all of its argument types are identical in both games.
+> A function is 'identical in both games' **only if** all of its instructions and argument types are identical in both games.
 
 > [!IMPORTANT]
 > Not every function in the games has been reversed yet.
