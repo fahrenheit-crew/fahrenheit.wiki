@@ -13,13 +13,7 @@ Several types of functions can be targeted depending on the constructor you use:
 | (`string`, `string`)         | A named function exported from a given library.             |
 | (`nint`)                     | A function at an absolute address, ex. an object's vftable. |
 
-A call location may target:
-- a pair of functions identical in both games.
-- a function exported from a given library.
-- a function at an offset in a given library.
-- a function at an absolute address, such as in an object's virtual function table.
-
-Each has a corresponding constructor
+A call location targeting an identical function pair will pick the correct function based on the currently active game.
 
 ## Call library
 Call handles are obtained through Fahrenheit's call library, `FhCall`.
