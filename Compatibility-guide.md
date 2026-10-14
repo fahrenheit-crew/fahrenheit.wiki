@@ -9,7 +9,7 @@ We offer **no support**, and provide **no guarantee of functionality** for any o
 `v1.0.0-alpha11` and previous **only** support the March 27th, '19 version.
 - The Steam manifest ID is `5168047039601173807`.
 
-`v1.0.0-alpha12` and onwards **only** support the latest Steam version (Oct 1st, '26).
+`v1.0.0-alpha12` and onwards **only** support the latest Steam version (October 1st, '26).
 - The Steam manifest ID is `1235377778411650212`.
 
 > [!NOTE]
