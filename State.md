@@ -35,6 +35,8 @@ These callbacks:
 - **Must not** throw. Faults and exceptions **must** be handled.
 - **Must not** store the `local_state_file` handle. The framework closes it after the callback completes.
 
+The format of local state is not prescribed. A mod may write whatever it deems fit into the file.
+
 ## Local state versioning
 When loading local state, a supplementary `FhLocalStateInfo` is provided. 
 
