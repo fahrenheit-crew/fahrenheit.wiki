@@ -11,7 +11,7 @@ During construction, you **must**:
 
 During construction, you **cannot**:
 - Use module handles, and hence interact with other modules.
-- Use [call handles](Call-handles), and hence call or hook game functions.
+- Use [call handles](Calls), and hence call or hook game functions.
 - Call any member or method of `FhApi`.
 
 ## Initialization
