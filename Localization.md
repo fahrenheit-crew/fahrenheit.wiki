@@ -1,3 +1,5 @@
+Fahrenheit mods can be localized into a number of languages, and automatically adjust to the active game language or a user-provided one.
+
 ## Localization API
 
 To localize a string for the current game language or a specific one, use `FhApi.Localization.localize`. For example:
