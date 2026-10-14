@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!IMPORTANT]
 > Ensure the folder you cloned to does not contain special characters. This can cause build errors.
 
 Fahrenheit is generally subdivided into two parts:
@@ -19,7 +19,7 @@ To build them all:
 
 Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 
-> [!NOTE]
+> [!TIP]
 > You can use a copy of the Stage 0 and Stage 1 loaders from the latest [release](https://github.com/fahrenheit-crew/fahrenheit/releases) on systems that cannot build them to compose a complete build.
 
 ## Native component or full build
@@ -62,5 +62,5 @@ To install/test your development build, in the folder in which you cloned Fahren
 - Debugging can be performed from Visual Studio. Pass ``--extdbg`` and optionally ``--wait`` to Stage 0, attach to either ``fhstage0.exe`` or ``FFX.exe``,
 and make sure to enable [mixed-mode debugging](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-debug-managed-and-native-code?view=vs-2022).
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember that `deploy/**` is not cleaned up automatically on rebuild. You may have to clean it yourself depending on the circumstances. 
