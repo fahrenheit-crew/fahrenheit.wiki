@@ -86,6 +86,15 @@ FhCall.SaveDataGetLoc.fnptr!(0x4C1, ptr_lm_location_prefix_encoded);
 byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 0);
 ```
 
+> [!IMPORTANT]
+> Be careful! `fnptr` can be `null` **if**:
+> - the targeted library is not loaded
+> - the named export cannot be found
+> 
+> If you want to call the method _anyway_ and crash if it is not present, use `fnptr!()`.
+>
+> If you want to only call if the method was found, use `fnptr?.Invoke()` instead.
+
 ## Hooking
 Use the `hook(FhModule, T hook_method)` method. You **must** do so in your module's initializer. See [Startup](Startup).
 
@@ -115,6 +124,12 @@ internal static FhMethodHandle<d_CDfileSize_PC> CDfileSize_PC => // ...
 private nint h_fsize_pc(int arg1) { } // <--- Equal return and argument types to delegate
 ```
 
+> [!IMPORTANT]
+> There is a limited exception to the rule that hooking must be done in a module's initializer.
+>
+> **If and only if** there are no hooks on a function when the initialization phase of startup has finished, it may be hooked at any later point.
+> **However**, such late hooks execute in insertion order, **not** in load order.
+
 ## Chaining from hooks
 In a hook, to execute the next call in the chain, use the `chain_from(T)` method, then invoke the call handle. 
 
@@ -127,9 +142,5 @@ private nint h_fsize_pc(int arg1) {
     // ...
 }
 ```
-
 > [!IMPORTANT]
-> There is a limited exception to the rule that hooking must be done in a module's initializer.
->
-> **If and only if** there are no hooks on a function when the initialization phase of startup has finished, it may be hooked at any later point.
-> **However**, such late hooks execute in insertion order, **not** in load order.
+> If `chain_from` is passed a function that is not in the given call's chain, `fnptr` is `null` and the behavior is undefined.
