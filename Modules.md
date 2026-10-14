@@ -9,8 +9,23 @@ Beyond being organizational scopes, modules possess the following properties:
 - Each gets its own log file.
 - Each gets to specify the games it supports.
 
-### Loading and initialization
+### Basic requirements
+A valid module has only two basic requirements.
+- It **must** have exactly one, public, parameterless constructor.
+- It **must** implement the `init` method. See [Initialization](Initialization).
 
+For example:
+```cs
+// A perfectly valid, minimal module that does nothing.
+[FhLoad(FhGameId.FFX | FhGameId.FFX2 | FhGameId.FFX2LM)]
+public sealed class ExampleModule : FhModule {
+    public override bool init(FhModContext mod_context, FileStream global_state_file) {
+        return true;
+    }
+}
+```
+
+### Loading and initialization
 For a module to be loaded, apply the [`FhLoad`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games it supports. For example:
 ```cs
 // Will be loaded in all three games.
