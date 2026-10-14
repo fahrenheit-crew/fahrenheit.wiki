@@ -6,7 +6,10 @@ This page describes where to find them and how to use them.
 To obtain a call handle, two pieces of information are needed: its _signature_ and _location_.
 
 ### Call signature
-The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunction of a function's calling convention, return types, and argument types.
+The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunction of a function's:
+- calling convention
+- return types
+- argument count and types.
 
 A function's signature is expressed by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/). For example:
 
