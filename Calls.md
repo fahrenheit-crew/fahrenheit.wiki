@@ -1,4 +1,4 @@
-Functions in the game and other libraries are called and hooked using [`FhCallHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/handles.cs#L248). 
+Functions in the game and other libraries are called and hooked using [`FhCallHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/ee0d0f9dc3d8e4ca7315cec3ebc834445721ee05/src/core/handles.cs#L248). 
 
 This page describes where to find them and how to use them.
 
@@ -24,7 +24,7 @@ represents a function returning `nint`, with one `int` argument, and `__cdecl` c
 > A signature is typically obtained with reverse-engineering tools like [IDA](https://hex-rays.com/ida-pro) or [Ghidra](https://github.com/NationalSecurityAgency/ghidra).
 
 ### Call location
-A function's location is expressed by a [`FhCallLocation`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/handles.cs#L59).
+A function's location is expressed by a [`FhCallLocation`](https://github.com/fahrenheit-crew/fahrenheit/blob/ee0d0f9dc3d8e4ca7315cec3ebc834445721ee05/src/core/handles.cs#L59).
 
 Several types of functions can be targeted depending on the constructor you use:
 | `FhCallLocation` constructor | Call type                 |
