@@ -77,7 +77,7 @@ Use the `fnptr` method. The return type and arguments depend on the call's signa
 
 For example:
 ```cs
-//[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+// [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
 // internal delegate void d_SaveDataGetLoc(int arg1, byte* arg2);
 FhCall.SaveDataGetLoc.fnptr!(0x4C1, ptr_lm_location_prefix_encoded);
 
