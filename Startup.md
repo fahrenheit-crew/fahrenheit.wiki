@@ -2,7 +2,7 @@ In Fahrenheit, startup is a two-stage process from a module's perspective. First
 
 It is important to understand which actions are valid to take at which time.
 
-### Construction
+## Construction
 Construction, true to its name, is the stage at which module constructors run.
 
 Thus, all of the aforementioned applies to your module's constructor, and any methods it calls.
@@ -16,7 +16,7 @@ During construction, you **cannot**:
 - Call or hook game functions.
 - Call any member or method of `FhApi`.
 
-### Initialization
+## Initialization
 Initialization, true to its name, is the stage at which modules' `init` methods run.
 
 During initialization, you **must**:
