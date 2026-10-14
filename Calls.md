@@ -4,6 +4,6 @@ This page describes the mechanics of their use.
 
 ## The call library
 
-## Using a method handle
+## Calling a function
 
 ## Hooking, and chaining from hooks
