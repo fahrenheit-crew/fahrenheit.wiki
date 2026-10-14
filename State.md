@@ -30,8 +30,10 @@ These callbacks:
 - **Must not** throw. Faults and exceptions **must** be handled.
 - **Must not** store the `local_state_file` handle. The framework closes it after the callback completes.
 
-When loading local state, a supplementary `FhLocalStateInfo` is provided. This structure
-contains the manifest `Version` of your mod that last wrote that state file. In this way
+## Local state versioning
+When loading local state, a supplementary `FhLocalStateInfo` is provided. 
+
+This structure contains the manifest `Version` of your mod that last wrote that state file. In this way
 you can safely handle updating your state file, or refusing to load it altogether.
 
 > [!IMPORTANT]
