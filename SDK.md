@@ -37,7 +37,7 @@ To enable local SDK mode, set that folder as a local NuGet feed.
 | [Visual Studio](https://visualstudio.microsoft.com/) | `Tools > NuGet Package Manager > Package Manager Settings > Source` |
 | [JetBrains Rider](https://www.jetbrains.com/rider/)  | `NuGet > Sources > Add feed` |
 
-When you rebuild Fahrenheit (and thus the local SDK), you **must** clear the local NuGet cache before building mods for the revised SDK to be recognized.
+When you rebuild Fahrenheit (and thus the SDK), you **must** clear the local NuGet cache before building mods for the new SDK to be recognized.
 | Build environment            | Setting location          |
 | ---------------------------- | ------------------------- |
 | [Visual Studio](https://visualstudio.microsoft.com/) | `Tools > NuGet Package Manager > Package Manager Settings > General > Clear NuGet local resources` |
