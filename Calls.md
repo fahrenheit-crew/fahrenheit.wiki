@@ -27,7 +27,7 @@ It is divided as such:
 
 ## Calling a function
 
-## Hooking, and chaining from hooks
+## Hooking
 Use the `hook(FhModule, T)` method. You must do so in your module's initializer. See [Startup](Startup).
 
 For example:
@@ -35,12 +35,31 @@ For example:
 public override bool init(FhModContext mod_context, FileStream global_state_file) {
     something_else();
 
-    return return FhCall.CDfileSize_PC.hook(this, h_fsize_pc);
+    return FhCall.CDfileSize_PC.hook(this, h_fsize_pc);
 }
 ``` 
 Hooks, in the vast majority of cases, execute in load order.
 
-In a hook, to call the next hook in the chain, use the `chain_from(T)` method, then invoke the call handle. For example:
+Hook methods:
+- **Must** be decorated with the correct [`[UnmanagedCallConv]`](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedcallconvattribute?view=net-10.0#examples) attribute.
+- **Must** have the same return and argument types as the call they are hooking.
+- **Must** either directly return **or** forward execution to the next hook by chaining.
+
+For example:
+```cs
+[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+internal delegate nint d_CDfileSize_PC(int arg1);
+internal static FhMethodHandle<d_CDfileSize_PC> CDfileSize_PC
+
+// CallConvs equal to [UnmanagedFunctionPointer] of delegate
+[UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )] 
+private nint h_fsize_pc(int arg1) { } // <--- Equal return and argument types to delegate
+```
+
+## Chaining from hooks
+In a hook, to call the next hook in the chain, use the `chain_from(T)` method, then invoke the call handle. 
+
+For example:
 ```cs
 [UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )]
 private nint h_fsize_pc(int arg1) {
