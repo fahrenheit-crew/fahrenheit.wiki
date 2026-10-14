@@ -29,13 +29,13 @@ Several types of functions can be targeted depending on the constructor you use:
 A call location targeting an identical function pair will pick the correct function based on the currently active game.
 
 ## Call library
-To avoid the need for users painstakingly finding this information by hand, Fahrenheit provides a _call library_. 
+To avoid the need to painstakingly find this information by hand, Fahrenheit provides a _call library_, `FhCall`. 
 
-It contains location information for _all_ functions in both FF X and X-2/LM, as well as signature information for functions that have been manually reversed.
+It contains:
+- location information for _all_ functions in both FF X and X-2/LM
+- signature information for functions that have been manually reversed.
 
-Call handles are obtained through Fahrenheit's call library, `FhCall`.
-
-It is divided as such:
+and has call handles for _all_ functions in both FF X and X-2/LM, divided as such:
 | Call type                   | Call library namespace    |
 | --------------------------- | ------------------------- |
 | Identical in both games     | `Fahrenheit.FhCall`       |
@@ -46,9 +46,7 @@ It is divided as such:
 > A function is 'identical in both games' **only if** all of its instructions and argument types are identical in both games.
 
 > [!IMPORTANT]
-> Not every function in the games has been reversed yet.
->
-> Functions whose type is `d_UnknownFn` have not been reversed, and you will likely not be able to call them successfully.
+> If there is no signature information for a function, its delegate type is `d_UnknownFn`. You will likely not be able to call it successfully.
 >
 > Raise an issue or contact us directly if you need a function to be reversed.
 
