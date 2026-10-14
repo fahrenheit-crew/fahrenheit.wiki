@@ -11,7 +11,7 @@ During construction, you **must**:
 
 During construction, you **cannot**:
 - Use module handles, and hence interact with other modules.
-- Call or hook game functions.
+- Use method handles, and hence call or hook game functions. See [Method handles](Method-handles).
 - Call any member or method of `FhApi`.
 
 ## Initialization
@@ -19,7 +19,7 @@ Initialization is the stage at which a module's `init` method runs. These restri
 
 During initialization, you **must**:
 - Subscribe to any events you wish to respond to.
-- Hook game functions. See [Method handles](Method-handles).
+- Use method handles to hook, but not call, game functions.
 
 During initialization, you **cannot**:
 - Call game functions.
@@ -27,6 +27,9 @@ During initialization, you **cannot**:
 During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
 - Call any member or method of `FhApi`.
+
+After initialization, you **can**:
+- Use method handles to call game functions.
 
 > [!IMPORTANT]
 > All modules have loaded by initialization time. If a module is not loaded by then, it never will be.
