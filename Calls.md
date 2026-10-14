@@ -35,9 +35,20 @@ For example:
 public override bool init(FhModContext mod_context, FileStream global_state_file) {
     something_else();
 
-    return FhCall.fiosUnifyFilename.hook(this, h_fiosUnifyFilename);
+    return return FhCall.CDfileSize_PC.hook(this, h_fsize_pc);
 }
 ``` 
+Hooks, in the vast majority of cases, execute in load order.
+
+In a hook, to call the next hook in the chain, use the `chain_from(T)` method, then invoke the call handle. For example:
+```cs
+[UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )]
+private nint h_fsize_pc(int arg1) {
+    // ...
+    nint rv = FhCall.CDfileSize_PC.chain_from(h_fsize_pc).fnptr!(arg1); // <---
+    // ...
+}
+```
 
 > [!IMPORTANT]
 > There is a limited exception to the rule that hooking must be done in a module's initializer.
