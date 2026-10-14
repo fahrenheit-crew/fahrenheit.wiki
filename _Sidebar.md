@@ -3,7 +3,7 @@
 - [Build and deployment](Build-and-deployment-guide)
 - [Compatibility](Compatibility-guide)
 
-# Overview / Fahrenheit 101
+# System overview
 - [Modules](Modules)
 - [Manifests](Manifests)
 - [Localization](Localization)
