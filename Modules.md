@@ -2,14 +2,14 @@ A module is a class deriving from [`FhModule`](https://github.com/fahrenheit-cre
 
 Mods, unless purely file-based, consist of anywhere from one to an unlimited number of modules. They allow you to split the combined functionality of your mods into smaller, legible, reusable pieces.
 
-Modules may retrieve instances of each other at runtime and interact with each other, facilitating mod compatibility.
+Modules may retrieve instances of each other at runtime and interact with each other.
 
 Beyond being organizational scopes, modules possess the following properties:
 - Each gets its own [global and local state](State).
 - Each gets its own log file.
 - Each gets to specify the games it supports.
 
-### Interacting with modules
+### Loading and initialization
 
 For a module to be loaded, it must be decorated with the [FhLoad](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute specifying which games it supports. For example:
 ```cs
@@ -22,5 +22,29 @@ public sealed class ModuleThatDoesThings : FhModule { }
 public sealed class ModuleThatAlsoDoesThings : FhModule { }
 ```
 
-If the correct game is launched, exactly one instance of the module will be instantiated.
+If the appropriate game is launched, Fahrenheit will instantiate the module.
+
+### Communicating with other modules
+
+To retrieve an instance of another module at runtime safely, use a [`FhModuleHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/handles.cs). For example:
+
+```cs
+FhModuleHandle<ModuleThatDoesThings>     h_one = new(this);
+FhModuleHandle<ModuleThatAlsoDoesThings> h_two = new(this);
+
+if (h_one.try_get_module(out ModuleThatDoesThings?     m_imgui) && 
+    h_two.try_get_module(out ModuleThatAlsoDoesThings? m_resload)) 
+{
+
+}
+//
+```
+
+> [!IMPORTANT]
+> You **must not** construct your own instances of modules. From Fahrenheit's perspective, such modules do not exist, thus none of their callbacks execute. 
+>
+> Furthermore, you **must not** assume that a DLL containing a given module was actually loaded.
+>
+> Handles allow you to deal with the absence of a required module gracefully.
+
 
