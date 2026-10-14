@@ -29,4 +29,4 @@ Starting from initialization, you **can**:
 - Call any member or method of `FhApi`.
 
 > [!IMPORTANT]
-> All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
+> All modules have loaded by initialization time. If a module is not loaded by then, it never will be.
