@@ -26,9 +26,9 @@ If you see a UAC icon (little blue shield) over your game executable:
 ## Other tools
 
 ### ffgriever's [External File Loader for FFX/FFX-2](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/150)
-You may encounter undefined behavior because Fahrenheit has an integrated external file loader.
+If Fahrenheit is in use, its integrated external file loader will override the ffgriever EFL.
 
-EFL mods are trivially convertible to Fahrenheit format. We strongly recommend that you do so and use the integrated EFL.
+Standalone EFL mods are trivially convertible to Fahrenheit format. We strongly recommend that you do so.
 
 ### [Untitled Project X](https://github.com/Kaldaien/UnX)
 To the best of our knowledge, this mod is no longer supported by its creator.
