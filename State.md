@@ -26,11 +26,11 @@ public override void load_local_state(FileStream local_state_file, FhLocalStateI
     // ...
 }
 ```
-These callbacks **must**:
-- Handle faults gracefully. Any exceptions that arise must be handled.
-- Not store the `local_state_file` handle. The framework closes it after the callback completes.
+These callbacks:
+- **Must** not throw. Faults and exceptions **must** be handled.
+- **Must not** store the `local_state_file` handle. The framework closes it after the callback completes.
 
 > [!IMPORTANT]
-> **Never** store your mod's data directly in the save file. **Always** use local state for per-save data storage.
+> **Never** store your mod's data directly in the save file, or in arbitrary other files. 
 >
-> Failing to do so makes saves impossible to load safely in the absence of your mod. 
+> **Always** use global and local state for data storage.
