@@ -110,7 +110,7 @@ Hooks, with rare exceptions, execute in load order.
 
 Hook methods:
 - **Must** be decorated with the correct [`[UnmanagedCallConv]`](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.unmanagedcallconvattribute?view=net-10.0#examples) attribute.
-- **Must** have the same return and argument types as the call they are hooking.
+- **Must** have the same signature as the call they are hooking.
 - **Must** either directly return **or** forward execution to the next hook by chaining.
 
 For example:
@@ -123,12 +123,11 @@ internal static FhMethodHandle<d_CDfileSize_PC> CDfileSize_PC => // ...
 [UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )] 
 private nint h_fsize_pc(int arg1) { } // <--- Equal return and argument types to delegate
 ```
-
 > [!IMPORTANT]
 > There is a limited exception to the rule that hooking must be done in a module's initializer.
 >
 > **If and only if** there are no hooks on a function when the initialization phase of startup has finished, it may be hooked at any later point.
-> **However**, such late hooks execute in insertion order, **not** in load order.
+> **However**, such "late" hooks execute in insertion order, **not** in load order.
 
 ## Chaining from hooks
 In a hook, to execute the next call in the chain, use the `chain_from(T)` method, then invoke the call handle. 
