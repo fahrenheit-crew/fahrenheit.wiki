@@ -10,7 +10,7 @@ Put simply, a signature says _what_ you are calling, and the location says _wher
 ### Call signature
 The function's signature is the `<T>` in `FhCallHandle<T>`. It is the conjunction of a function's:
 - calling convention
-- return types
+- return type
 - argument count and types.
 
 A function's signature is expressed by a [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/). For example:
@@ -38,7 +38,14 @@ A call location targeting an identical function pair will pick the correct funct
 
 For example:
 ```cs
-
+// (nint, nint) - Identical function pair.
+var loc = new FhCallLocation(0x36D660, 0x1397D0);
+// (string, nint) - Function at an offset.
+var loc = new FhCallLocation("FFX.exe", 0x25A620); 
+// (string, string) - Named export.
+var loc = new FhCallLocation("magic_0003.dll", "GetEffectOverlayTable"); 
+// (nint) - Absolute address.
+var loc = new FhCallLocation(ptr_swapchain->lpVtbl[8]);
 ```
 
 ## Call library
@@ -66,6 +73,13 @@ and has call handles for _all_ functions in both FF X and X-2/LM, divided as suc
 > Raise an issue or contact us directly if you need a function to be reversed.
 
 ## Calling a function
+Use the `fnptr` method. The return type and arguments depend on the call's signature.
+
+For example:
+```cs
+byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 0);
+FhCall.SaveDataGetLoc.fnptr!(0x4C1, ptr_lm_location_prefix_encoded);
+```
 
 ## Hooking
 Use the `hook(FhModule, T hook_method)` method. You **must** do so in your module's initializer. See [Startup](Startup).
