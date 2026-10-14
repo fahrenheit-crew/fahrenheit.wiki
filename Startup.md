@@ -21,9 +21,6 @@ Initialization is the stage at which a module's `init` method runs. These restri
 - Subscribe to any events you wish to respond to.
 - Use call handles to hook, but not call, game functions.
 
-During initialization, you **cannot**:
-- Use call handles to call game functions.
-
 During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
 - Call any member or method of `FhApi`.
