@@ -12,7 +12,7 @@ Beyond being organizational scopes, modules possess the following properties:
 ### Basic requirements
 A valid module has three basic requirements.
 - It **must** have exactly one, public, parameterless constructor.
-- It **must** implement the `init` method. See [Initialization](Initialization).
+- It **must** implement the `init` method. See [Startup](Startup).
 - It **must** have the [`FhLoad`](https://github.com/fahrenheit-crew/fahrenheit/blob/6a077ffdf3d9888bad66c74a2740effca4acb36e/src/core/bootloader.cs#L157) attribute applied declaring which games it supports.
 
 For example:
