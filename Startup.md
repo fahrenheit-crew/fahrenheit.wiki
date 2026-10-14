@@ -24,7 +24,7 @@ During initialization, you **must**:
 During initialization, you **cannot**:
 - Call game functions.
 
-Starting from initialization, you **can**:
+During and after initialization, you **can**:
 - Use module handles, and hence interact with other modules.
 - Call any member or method of `FhApi`.
 
