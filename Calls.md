@@ -2,8 +2,24 @@ Functions in the game and other libraries are called and hooked using [`FhCallHa
 
 This page describes the mechanics of their use.
 
-## Call handle types
+## Call location
+To obtain a handle for a call, its location must be specified in a `FhCallLocation`.
 
+Several types of functions can be targeted depending on the constructor you use:
+| `FhCallLocation` constructor | Call type                 |
+| ---------------------------- | ------------------------- |
+| (`nint`, `nint`)             | A pair of functions identical in both games.                |
+| (`string`, `nint`)           | A function at an offset in a given library.                 |
+| (`string`, `string`)         | A named function exported from a given library.             |
+| (`nint`)                     | A function at an absolute address, ex. an object's vftable. |
+
+A call location may target:
+- a pair of functions identical in both games.
+- a function exported from a given library.
+- a function at an offset in a given library.
+- a function at an absolute address, such as in an object's virtual function table.
+
+Each has a corresponding constructor
 
 ## Call library
 Call handles are obtained through Fahrenheit's call library, `FhCall`.
@@ -28,7 +44,7 @@ It is divided as such:
 ## Calling a function
 
 ## Hooking
-Use the `hook(FhModule, T)` method. You **must** do so in your module's initializer. See [Startup](Startup).
+Use the `hook(FhModule, T hook_method)` method. You **must** do so in your module's initializer. See [Startup](Startup).
 
 For example:
 ```cs
@@ -57,7 +73,7 @@ private nint h_fsize_pc(int arg1) { } // <--- Equal return and argument types to
 ```
 
 ## Chaining from hooks
-In a hook, to call the next hook in the chain, use the `chain_from(T)` method, then invoke the call handle. 
+In a hook, to execute the next call in the chain, use the `chain_from(T)` method, then invoke the call handle. 
 
 For example:
 ```cs
