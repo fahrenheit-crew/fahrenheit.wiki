@@ -46,7 +46,9 @@ and has call handles for _all_ functions in both FF X and X-2/LM, divided as suc
 > A function is 'identical in both games' **only if** all of its instructions and argument types are identical in both games.
 
 > [!IMPORTANT]
-> If there is no signature information for a function, its delegate type is `d_UnknownFn`. You will likely not be able to call it successfully.
+> If no signature information exists for a function, its delegate type is `d_UnknownFn`. 
+>
+> You will likely not be able to call it successfully.
 >
 > Raise an issue or contact us directly if you need a function to be reversed.
 
