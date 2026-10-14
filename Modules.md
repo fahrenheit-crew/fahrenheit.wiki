@@ -42,8 +42,7 @@ Your module will be automatically loaded and constructed when a supported game i
 > 
 > Read below for how to obtain instances of other modules at runtime.
 
-## Communicating with other modules
-
+## Module handles
 To retrieve an instance of another module at runtime safely, use a [`FhModuleHandle<T>`](https://github.com/fahrenheit-crew/fahrenheit/blob/main/src/core/handles.cs). For example:
 
 ```cs
