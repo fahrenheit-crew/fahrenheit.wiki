@@ -98,9 +98,7 @@ byte* ptr_location_name_encoded = FhCall.AtelGetSaveDicName.fnptr!(location_id, 
 ## Hooking
 To hook a call through a handle, use the `hook(FhModule, T hook_method)` method. 
 
-As explained in [Startup](Startup), you **must** do so in your module's initializer.
-
-For example:
+As explained in [Startup](Startup), you **must** do so in your module's initializer. For example:
 ```cs
 public override bool init(FhModContext mod_context, FileStream global_state_file) {
     something_else();
@@ -132,9 +130,7 @@ private nint h_fsize_pc(int arg1) { } // <--- Equal return and argument types to
 > **However**, such "late" hooks execute in insertion order, **not** in load order.
 
 ## Chaining from hooks
-In a hook, to execute the next call in the chain, use the `chain_from(T)` method, then invoke the call handle. 
-
-For example:
+In a hook, to execute the next call in the chain, use the `chain_from(T)` method, then invoke the call. For example:
 ```cs
 [UnmanagedCallConv(CallConvs = [ typeof(CallConvCdecl) ] )]
 private nint h_fsize_pc(int arg1) {
