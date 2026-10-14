@@ -17,7 +17,7 @@ During construction, you **cannot**:
 ## Initialization
 Initialization is the stage at which a module's `init` method runs. These restrictions apply to it, and anything it calls.
 
-During initialization, you **must**:
+**Only** during initialization, you **can**:
 - Subscribe to any events you wish to respond to.
 - Use method handles to hook, but not call, game functions.
 
