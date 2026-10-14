@@ -21,7 +21,9 @@ During initialization, you **must**:
 
 During initialization, you **can**:
 - Link with other modules.
-  - All modules have loaded by this point. If a module is not loaded by now, then it never will be, and vice versa.
+
+> [!IMPORTANT]
+> All modules have loaded by initialization time. If a module is not loaded by then, it never will be, and vice versa.
 
 During initialization, you **cannot**:
 - Call or hook game functions.
