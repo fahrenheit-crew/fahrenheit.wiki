@@ -8,10 +8,19 @@ Follow the 'Managed component prerequisites' section of the [build and deploymen
 
 Clone the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), and navigate to the folder you cloned to.
 
+> [!IMPORTANT]
+> You can build in two configurations: **Debug** or **Release**.
+> 
+> **Debug** is used when testing, and allows you to use a debugger. **Release** is used when preparing a mod for distribution.
+>
+> Paths and commands will vary based on which you chose, and are marked `{D|R}` in this guide. 
+> The `D` option applies when building in Debug, `R` in Release.
+
 What follows next depends on the tool you chose in the build and deployment guide.
+
 | Build tool    | Instructions |
 | ------------  | ------------ |
-| CLI .NET SDK  | At a terminal, `dotnet build -c {Debug\|Release} .\Fahrenheit.Mods.Template.slnx`    |
+| CLI .NET SDK  | At a terminal, `dotnet build -c {Debug\|Release} .\Fahrenheit.Mods.Template.slnx`.  |
 | Visual Studio | Open `Fahrenheit.Mods.Template.slnx`, then `Build > Build Solution` (Ctrl+Shift+B). |
 
-The build should succeed. You will find the result in `artifacts/deploy/{dbg,rel}/mods`.
+The build should succeed. You will find the result in `artifacts/deploy/{dbg|rel}/mods`.
