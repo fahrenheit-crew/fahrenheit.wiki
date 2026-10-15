@@ -20,7 +20,6 @@ Clone the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), a
 > Paths and commands depend on your choice, and are marked `{D|R}` in this guide. The `D` option applies when building in Debug, and the `R` option when building in Release.
 
 What follows next depends on the tool you chose in the build and deployment guide.
-
 | Build tool      | Instructions |
 | --------------  | ------------ |
 | CLI .NET SDK    | At a terminal, `dotnet build -c {Debug\|Release} .\Fahrenheit.Mods.Template.slnx`.  |
@@ -29,7 +28,11 @@ What follows next depends on the tool you chose in the build and deployment guid
 
 The build should succeed. You will find the result in `artifacts/deploy/{dbg|rel}/mods`.
 
-## Testing your template mod
+> [!IMPORTANT]
+> Read [Mod structure](Mod-structure) at this point to familiarize yourself with what each file does,
+> and essential terminology such as the mod ID you will need to understand.
+
+## Testing the template mod
 
 ### Installing Fahrenheit
 Open `src/Fahrenheit.Mods.Template.csproj`, and take note of the `Project` line. For example:
