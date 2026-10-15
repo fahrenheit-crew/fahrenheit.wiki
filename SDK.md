@@ -32,7 +32,7 @@ where `1.0.0-alpha12` is replaced by the version of Fahrenheit you wish to build
 ## Local/unofficial SDKs
 Every time you build Fahrenheit locally, a matching SDK will be produced in `artifacts/pkg/{dbg,rel}`.
 
-To enable local SDK mode, set that folder as a local NuGet feed.
+To enable use of local SDKs, set that folder as a local NuGet feed.
 | Build environment            | Setting location          |
 | ---------------------------- | ------------------------- |
 | [Visual Studio](https://visualstudio.microsoft.com/) | `Tools > NuGet Package Manager > Package Manager Settings > Source` |
