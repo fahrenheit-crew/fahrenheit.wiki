@@ -19,7 +19,7 @@ Depending on your exact needs, you will build your mod against either a global (
 > **Only a mod built against the global, official SDK of a given Fahrenheit version is compatible with it.**
 
 ## Global/official SDKs
-For each official release of Fahrenheit, the corresponding SDK is published as [`Fahrenheit.Sdk`](https://www.nuget.org/packages/Fahrenheit.Sdk) on NuGet.
+For each [official release](https://github.com/fahrenheit-crew/fahrenheit/releases) of Fahrenheit, the corresponding SDK is published as [`Fahrenheit.Sdk`](https://www.nuget.org/packages/Fahrenheit.Sdk) on NuGet.
 
 To build a valid Fahrenheit mod, in your C# project file, you need only specify:
 ```xml
