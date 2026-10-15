@@ -31,4 +31,4 @@ Open `src/Fahrenheit.Mods.Template.csproj`, and take note of the `Project` line.
 ```
 Note the version of Fahrenheit you built for. It is the string that follows the forward slash- in this case, `1.0.0-alpha11`.
 
-Go to the 
+Install the corresponding version of Fahrenheit according to the [installation guide](Installation-guide#installing).
