@@ -57,11 +57,14 @@ A Fahrenheit localization file is a [JSON file](https://www.json.org/json-en.htm
 An example is given here:
 ```
 {
-    "received_backup_message.doom": "Your friend's death dooms you.",
-    "received_backup_message.grave_hp": "You feel inclined to follow in your friend's footsteps.",
-    "received_backup_message.bad_breath": "Your friend's death leaves a bad taste in your mouth.",
-    "received_backup_message.random": "Your friend's death twists your fate.",
-    "received_backup_message.generic": "You are touched by your friend's death."
+    "chr_stat_desc.str": "Strength affects the damage of your physical attacks.",
+    "chr_stat_desc.mag": "Magic affects the damage of your magical attacks.",
+    "chr_stat_desc.def": "Defense affects the damage you take from physical attacks.",
+    "chr_stat_desc.mdf": "Magic Defense affects the damage you take from magical attacks.",
+    "chr_stat_desc.agi": "Agility affects how quickly you get turns in combat.",
+    "chr_stat_desc.acc": "Accuracy affects your chance to hit physical attacks.",
+    "chr_stat_desc.eva": "Evasion affects your chance to dodge physical attacks.",
+    "chr_stat_desc.lck": "Luck affects your chance to hit and dodge physical attacks, and deal critical hits."
 }
 ```
 
