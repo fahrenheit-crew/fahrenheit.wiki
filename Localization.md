@@ -7,13 +7,13 @@ To localize a string for the current game language or a specific one, use `FhApi
 public class TemplateModule : FhModule {
     public void fn() {
         // To get your module's string with a given ID for the current game language
-        string loc = FhApi.Localization.localize("backup_message.doom", this);
+        string loc = FhApi.Localization.localize("string_a", this);
 
         // To get another module's string with a given ID for the current game language
         string loc = FhApi.Localization.localize("Fahrenheit.TemplateModule.string_b");
 
         // To get your module's string with a given ID for a specific language
-        string loc = FhApi.Localization.localize("backup_message.doom", this, "de-DE");
+        string loc = FhApi.Localization.localize("string_a", this, "de-DE");
 
         // To get another module's string with a given ID for a specific language
         string loc = FhApi.Localization.localize("Fahrenheit.TemplateModule.string_b", null, "de-DE");
