@@ -14,7 +14,7 @@ Clone the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), a
 > **Debug** is used when testing, and allows you to use a debugger. **Release** is used when preparing a mod for distribution.
 >
 > Paths and commands will vary based on which you chose, and are marked `{D|R}` in this guide. 
-> The `D` option applies when building in Debug, `R` in Release.
+> The `D` option applies when building in Debug, and the `R` option in Release.
 
 What follows next depends on the tool you chose in the build and deployment guide.
 
