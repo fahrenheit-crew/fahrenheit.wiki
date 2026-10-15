@@ -7,8 +7,6 @@ Depending on your exact needs, you will build your mod against either a global (
 | Local (unofficial)           | Building against a local, modified Fahrenheit. For research/testing/Fahrenheit developers. |
 
 > [!IMPORTANT]
-> Publicly distributed mods **must**, without exception, use the global SDK.
->
 > Use a local SDK **if, and only if**:
 > - you are testing your mod against a pre-release of Fahrenheit.
 > - you are preparing changes to Fahrenheit itself. 
@@ -16,6 +14,8 @@ Depending on your exact needs, you will build your mod against either a global (
 > Such changes **must** be submitted as a pull request to become part of Fahrenheit and included in the next global SDK.
 
 > [!IMPORTANT]
+> Publicly distributed mods **must**, without exception, use the global SDK.
+>
 > **Only a mod built against the global, official SDK of a given Fahrenheit version is compatible with it.**
 
 ## Global/official SDKs
