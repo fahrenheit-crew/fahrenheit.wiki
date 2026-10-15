@@ -54,4 +54,9 @@ In it, add the mod ID on an empty line, then save.
 ### Launching Fahrenheit
 Run Fahrenheit according to the [installation guide](Installation-guide#running).
 
-If you see `Template Mod` in the loaded list in the top left of the screen, congratulations on successfully building your first Fahrenheit mod!
+If you see `Template Mod` in the loaded list in the top left of the screen, congratulations!
+
+## Next steps
+Now that you know how to build a Fahrenheit mod, you can begin customizing the template!
+
+Begin by changing its mod ID and manifest properties. See [Manifests](Manifests). After that, the world is your oyster. Have fun!
