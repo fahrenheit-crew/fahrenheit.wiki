@@ -1,5 +1,10 @@
 This guide will ensure you are ready to build Fahrenheit mods by building the template mod.
 
+> [!IMPORTANT]
+> If you get stuck or confused, no worries! Contact us in the [Cid's Salvage Ship](https://discord.gg/AGx2grw9nD) Discord for assistance.
+>
+> Make sure to attentively read all 'Important' notices in the documentation. They're marked that way for a reason.
+
 ## Preparation
 Follow the 'Managed component prerequisites' section of the [build and deployment guide](Build-and-deployment-guide#managed-component-prerequisites).
 
@@ -45,4 +50,6 @@ In it, add a line equal to your mod ID. In this example, it is `fhtemplate`.
 ### Launching Fahrenheit
 Run Fahrenheit according to the [installation guide](Installation-guide#running).
 
-If you see `Template Mod` in the loaded list in the top left of your screen, congratulations! You've just built your first Fahrenheit mod.
+If you see `Template Mod` in the loaded list in the top left of the screen, congratulations! 
+
+You've successfully built your first Fahrenheit mod.
