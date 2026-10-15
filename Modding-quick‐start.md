@@ -25,6 +25,8 @@ What follows next depends on the tool you chose in the build and deployment guid
 The build should succeed. You will find the result in `artifacts/deploy/{dbg|rel}/mods`.
 
 ## Testing your template mod
+
+### Installing Fahrenheit
 Open `src/Fahrenheit.Mods.Template.csproj`, and take note of the `Project` line. For example:
 ```xml
 <Project Sdk="Fahrenheit.Sdk/1.0.0-alpha11">
@@ -32,3 +34,6 @@ Open `src/Fahrenheit.Mods.Template.csproj`, and take note of the `Project` line.
 Note the version of Fahrenheit you built for. It is the string that follows the forward slash- in this case, `1.0.0-alpha11`.
 
 Install the corresponding version of Fahrenheit according to the [installation guide](Installation-guide#installing).
+
+### Installing the mod
+Take the `mods` folder under `artifacts/deploy/{dbg|rel}` and copy it to the Fahrenheit [installation directory](Install-structure).
