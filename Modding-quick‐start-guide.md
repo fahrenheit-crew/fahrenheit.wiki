@@ -25,7 +25,7 @@ What follows next depends on the tool you chose in the build and deployment guid
 | --------------  | ------------ |
 | CLI .NET SDK    | At a terminal, `dotnet build -c {Debug\|Release} .\Fahrenheit.Mods.Template.slnx`.  |
 | Visual Studio   | Open `Fahrenheit.Mods.Template.slnx`, then `Build > Build Solution` or (Ctrl+Shift+B). |
-| JetBrains Rider | Open `Fahrenheit.Mods.Template.slnx`, then click the hammer icon or (Ctrl+Shift+B). |
+| JetBrains Rider | Open `Fahrenheit.Mods.Template.slnx`, then `Build > Build Solution` or (Ctrl+Shift+B). |
 
 The build should succeed. You will find the result in `artifacts/deploy/{dbg|rel}/mods`.
 
