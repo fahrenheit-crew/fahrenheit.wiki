@@ -3,7 +3,7 @@ This guide will ensure you are ready to build Fahrenheit mods by building the te
 > [!IMPORTANT]
 > If you get stuck or confused, worry not! Contact us in the [Cid's Salvage Ship](https://discord.gg/AGx2grw9nD) Discord for assistance.
 >
-> Make sure to attentively read all 'Important' notices in the documentation. They're marked that way for a reason.
+> **Never** skip 'Important' notices in the documentation. They are marked that way for a reason.
 
 ## Preparation
 Follow the 'Managed component prerequisites' section of the [build and deployment guide](Build-and-deployment-guide#managed-component-prerequisites).
@@ -29,8 +29,9 @@ What follows next depends on the tool you chose in the build and deployment guid
 The build should succeed. You will find the result in `artifacts/deploy/{dbg|rel}/mods`.
 
 > [!IMPORTANT]
-> Read [Mod structure](Mod-structure) at this point to familiarize yourself with what each file does,
-> and essential terminology such as the mod ID you will need to understand.
+> Read [Mod structure](Mod-structure) at this point to familiarize yourself with what each file does.
+>
+> At the very least, you should know what the 'mod ID' is to proceed. In this example, it is `fhtemplate`.
 
 ## Testing the template mod
 
@@ -48,7 +49,7 @@ Copy the `mods` folder under `artifacts/deploy/{dbg|rel}` to the Fahrenheit [ins
 
 Create an empty file called `loadorder` under `mods` if it does not already exist.
 
-In it, add a line equal to your mod ID. In this example, it is `fhtemplate`.
+In it, add the mod ID on an empty line, then save.
 
 ### Launching Fahrenheit
 Run Fahrenheit according to the [installation guide](Installation-guide#running).
