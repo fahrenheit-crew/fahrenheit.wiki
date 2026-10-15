@@ -1,7 +1,7 @@
 This guide will ensure you are ready to build Fahrenheit mods by guiding you through building the official mod template.
 
 > [!IMPORTANT]
-> Don't worry if you get confused or stuck! Contact us in the [Cid's Salvage Ship](https://discord.gg/AGx2grw9nD) Discord for assistance.
+> If you get stuck or confused, don't worry! Contact us in the [Cid's Salvage Ship](https://discord.gg/AGx2grw9nD) Discord for assistance.
 
 > [!IMPORTANT]
 > Always read notes marked 'Important'. They are critical to your understanding of a page's subject.
