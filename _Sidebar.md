@@ -5,9 +5,9 @@
 
 # System overview
 - [Mod structure](Mod-structure)
-- [SDK](SDK)
 - [Manifests](Manifests)
 - [Modules](Modules)
+- [SDK](SDK)
 - [Startup](Startup)
 - [State](State)
 - [Settings](Settings)
