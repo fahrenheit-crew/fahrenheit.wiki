@@ -36,4 +36,13 @@ Note the version of Fahrenheit you built for. It is the string that follows the 
 Install the corresponding version of Fahrenheit according to the [installation guide](Installation-guide#installing).
 
 ### Installing the mod
-Take the `mods` folder under `artifacts/deploy/{dbg|rel}` and copy it to the Fahrenheit [installation directory](Install-structure).
+Copy the `mods` folder under `artifacts/deploy/{dbg|rel}` to the Fahrenheit [installation directory](Install-structure).
+
+Create an empty file called `loadorder` under `mods` if it does not already exist.
+
+In it, add a line equal to your mod ID. In this example, it is `fhtemplate`.
+
+### Launching Fahrenheit
+Run Fahrenheit according to the [installation guide](Installation-guide#running).
+
+If you see `Template Mod` in the loaded list in the top left of your screen, congratulations! You've just built your first Fahrenheit mod.
