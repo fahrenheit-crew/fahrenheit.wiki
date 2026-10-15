@@ -55,7 +55,7 @@ For example:
 A Fahrenheit localization file is a [JSON file](https://www.json.org/json-en.html) containing a single dictionary with string keys and values.
 
 An example is given here:
-```
+```json
 {
     "chr_stat_desc.str": "Strength affects the damage of your physical attacks.",
     "chr_stat_desc.mag": "Magic affects the damage of your magical attacks.",
