@@ -42,6 +42,7 @@ When you rebuild Fahrenheit (and thus the SDK), you **must** clear the local NuG
 | ---------------------------- | ------------------------- |
 | [Visual Studio](https://visualstudio.microsoft.com/) | `Tools > NuGet Package Manager > Package Manager Settings > General > Clear NuGet local resources` |
 | [JetBrains Rider](https://www.jetbrains.com/rider/)  | `NuGet > Folders > {Global Packages, Package Cache} > Clear Selected Caches` |
+You may additionally have to restart your IDE after doing so.
 
 > [!IMPORTANT]
 > Ensure `<Version>` in `Directory.Build.props` when building locally is higher than any published official SDK.
