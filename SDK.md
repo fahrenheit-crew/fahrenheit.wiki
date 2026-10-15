@@ -44,6 +44,6 @@ When you rebuild Fahrenheit (and thus the SDK), you **must** clear the local NuG
 | [JetBrains Rider](https://www.jetbrains.com/rider/)  | `NuGet > Folders > {Global Packages, Package Cache} > Clear Selected Caches` |
 
 > [!IMPORTANT]
-> To avoid issues, ensure `<Version>` in `Directory.Build.props` when building locally is higher than any published official SDK.
+> Ensure `<Version>` in `Directory.Build.props` when building locally is higher than any published official SDK.
 >
 > When building for distribution, you **must** ensure that the local SDK source is disabled in your IDE.
