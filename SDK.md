@@ -14,7 +14,8 @@ Depending on your exact needs, you will build your mod against either a global (
 > - you are preparing changes to Fahrenheit itself. 
 >
 > Such changes **must** be submitted as a pull request to become part of Fahrenheit and included in the next global SDK.
-> 
+
+> [!IMPORTANT]
 > **Only a mod built against the global, official SDK of a given Fahrenheit version is compatible with it.**
 
 ## Global/official SDKs
