@@ -7,11 +7,13 @@ Fahrenheit is generally subdivided into two parts:
 
 All systems can build the managed components. Windows systems can perform full builds.
 
-## Managed component build
+## Managed component prerequisites
 
 One of the following is required:
 - A .NET IDE such as [JetBrains Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/).
 - The CLI [.NET SDK](https://dotnet.microsoft.com/en-us/download).
+
+## Managed component build
 
 To build them all:
 - With a .NET IDE, build the solution.
@@ -22,7 +24,7 @@ Errors relating to the 'Stage 0' and 'Stage 1' loader projects may be ignored.
 > [!TIP]
 > You can use a copy of the Stage 0 and Stage 1 loaders from the latest [release](https://github.com/fahrenheit-crew/fahrenheit/releases) on systems that cannot build them to compose a complete build.
 
-## Native component or full build
+## Full build prerequisites
 
 Requires Visual Studio 2026 on Windows (IDE or Build Tools only) with the following workloads:
 - C++ desktop development
@@ -41,7 +43,7 @@ Second, enable the `vcpkg` package manager by issuing `vcpkg integrate install` 
 
 You may then restart Visual Studio and begin working with Fahrenheit.
 
-### Building
+## Full build
 To build at a Developer PowerShell:
 ```
 msbuild .\Fahrenheit.slnx /t:Restore /p:Configuration=Release
