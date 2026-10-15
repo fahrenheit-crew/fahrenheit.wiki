@@ -36,4 +36,4 @@ There are three requirements for setting providers:
 ## The mod configuration UI
 At any point, the user may raise the mod configuration UI by pressing F7.
 
-{Rest TBD}
+[This section will be added when PR #332 and the configuration visuals are available.]
