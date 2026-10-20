@@ -10,7 +10,7 @@ This guide will ensure you are ready to build Fahrenheit mods by guiding you thr
 Follow the 'Managed component prerequisites' section of the [build and deployment guide](Build-and-deployment-guide#managed-component-prerequisites).
 
 ## Building the template mod
-Generate a new repository from the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), then:
+Navigate to the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), then:
 - Click 'Use this template'.
 - Clone the repository you created.
 - Navigate to the folder you cloned to.
