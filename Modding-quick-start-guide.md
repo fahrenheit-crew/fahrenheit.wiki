@@ -13,6 +13,9 @@ Follow the 'Managed component prerequisites' section of the [build and deploymen
 Generate a new repository from the [template mod](https://github.com/fahrenheit-crew/fh-mods-template), clone it, and navigate to the folder you cloned to.
 
 > [!IMPORTANT]
+> Click 'Use this template'. **Do not** click 'Fork'.
+
+> [!IMPORTANT]
 > You can build in two configurations: **Debug** or **Release**.
 > 
 > - **Debug** is used when testing, and allows you to use a debugger.
