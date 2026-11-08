@@ -43,7 +43,7 @@ Keeps your mods.
 - Contains **one folder per mod**, plus a **load order file**.
 - For an individual mod directory's structure, see [Mod structure](Mod-structure).
 > [!IMPORTANT]
-> Fahrenheit will not start without the load order file. **Do not** delete it.
+> No mods will load if the load order file is missing. **Do not** delete it.
 
 ### `saves`
 Keeps your save sets, which keep your save games.
