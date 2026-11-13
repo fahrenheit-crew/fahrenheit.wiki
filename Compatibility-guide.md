@@ -52,3 +52,10 @@ If you do not, the game will deadlock on boot because both SK and Fahrenheit att
 You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Compatibility properties`.
 
 If you do not, Fahrenheit's user interface will not display, making you unable to save/load and interact with mods.
+
+### Malwarebytes Anti-Malware
+Malwarebytes' AMSI provider (`mbamsi32.dll`) may, in certain scenarios, bring the process down. This typically manifests as:
+```
+[!] SymUnloadModule64() failed with code 0x57.
+```
+The only currently known recourse is to disable it.
