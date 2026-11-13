@@ -53,7 +53,7 @@ You **must** enable 'Use Microsoft Detours API hooking' in `Setup > General > Co
 
 If you do not, Fahrenheit's user interface will not display, making you unable to save/load and interact with mods.
 
-### Malwarebytes Anti-Malware
+### [Malwarebytes Anti-Malware](https://www.malwarebytes.com/)
 Malwarebytes' AMSI provider (`mbamsi32.dll`) may, in certain scenarios, bring the process down. This typically manifests as:
 ```
 [!] SymUnloadModule64() failed with code 0x57.
